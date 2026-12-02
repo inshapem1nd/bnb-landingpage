@@ -137,6 +137,27 @@
         </div>
     </section>
 
+    <!-- Newsletter Pop-up (Drop 01) -->
+    <div id="nl-backdrop" class="nl-backdrop" hidden></div>
+    <div id="nl-modal" class="nl-modal" role="dialog" aria-modal="true" aria-labelledby="nl-title" hidden>
+        <button type="button" class="nl-close" id="nl-close" data-i18n-aria="nl_close" aria-label="Close">&times;</button>
+        <p class="nl-eyebrow" data-i18n="nl_eyebrow">CLOTHING DROP</p>
+        <h2 class="nl-title" id="nl-title" data-i18n="nl_title">DROP 01.<br>FIRST COME, FIRST SERVED.</h2>
+        <p class="nl-sub" data-i18n="nl_sub">Limited pieces. The list gets access first.</p>
+        <form id="nl-form" class="nl-form" novalidate>
+            <label class="nl-sr" for="nl-email" data-i18n="nl_placeholder">Your email</label>
+            <input type="email" id="nl-email" name="email" class="nl-input" autocomplete="email" inputmode="email" required data-i18n-ph="nl_placeholder" placeholder="Your email">
+            <input type="text" name="website" id="nl-hp" class="nl-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit" class="nl-button" id="nl-submit" data-i18n="nl_button">JOIN THE LIST</button>
+            <p class="nl-consent"><span data-i18n="nl_consent">By signing up you agree to receive emails from INSHAPE MIND. Unsubscribe anytime. We'll send a confirmation email first.</span> <a href="#datenschutz" id="nl-privacy" data-i18n="nl_privacy">Privacy Policy</a></p>
+            <p class="nl-msg nl-error" id="nl-error" role="alert" hidden></p>
+        </form>
+        <div class="nl-success" id="nl-success" role="status" hidden>
+            <p class="nl-success-title" data-i18n="nl_success">Almost there – confirm your email.</p>
+            <p class="nl-success-sub" data-i18n="nl_success_sub">We just sent you a confirmation link. Check your spam folder if you don't see it.</p>
+        </div>
+    </div>
+
     <!-- Impressum & Datenschutz Section (Initially Hidden) -->
     <section id="legal-section" class="legal-section" style="display: none;">
         <div class="container" style="text-align: left; padding: 2rem 5%;">
@@ -149,6 +170,7 @@
     <footer class="footer">
         <p data-i18n="footer">&copy; 2026 INSHAPE MIND. All rights reserved.</p>
         <div class="legal-links">
+            <a href="#drop" id="nl-open" data-i18n="nl_footer">Drop 01 List</a> |
             <a href="#impressum" onclick="showLegal('impressum')" data-i18n="impressum_link">Impressum</a> | 
             <a href="#datenschutz" onclick="showLegal('datenschutz')" data-i18n="datenschutz_link">Datenschutz</a>
         </div>
@@ -176,7 +198,7 @@
             Tyrone Kreim, Oidtmannhof 4, 41812 Erkelenz, inshapemind@outlook.com<br><br>
             
             <strong>2. Welche Daten werden erhoben</strong><br>
-            Diese Anwendung (Built Not Born Blueprint) selbst erhebt, speichert oder übermittelt keine personenbezogenen Daten. Eingaben in den Rechnern (Gewicht, Größe, Alter etc.) werden ausschließlich lokal in deinem Browser verarbeitet und nirgendwo gespeichert oder übertragen.<br><br>
+            Diese Anwendung (Built Not Born Blueprint) selbst erhebt, speichert oder übermittelt keine personenbezogenen Daten – mit Ausnahme der freiwilligen Newsletter-Anmeldung (siehe Punkt 9). Eingaben in den Rechnern (Gewicht, Größe, Alter etc.) werden ausschließlich lokal in deinem Browser verarbeitet und nirgendwo gespeichert oder übertragen.<br><br>
             
             <strong>3. Zahlungsabwicklung</strong><br>
             Der Kauf erfolgt über den externen Anbieter Gumroad. Bei einem Kauf werden deine Daten (z.B. Name, E-Mail-Adresse, Zahlungsdaten) direkt von Gumroad verarbeitet. Es gelten dessen Datenschutzbestimmungen: gumroad.com/privacy<br><br>
@@ -193,8 +215,11 @@
             <strong>7. Deine Rechte</strong><br>
             Du hast jederzeit das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten sowie ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde. Wende dich dafür an: inshapemind@outlook.com<br><br>
             
-            <strong>8. Änderungen</strong><br>
-            Diese Datenschutzerklärung kann bei Weiterentwicklung der Anwendung (z.B. Hinzufügen von Tracking oder Newsletter) angepasst werden.
+            <strong>9. Newsletter (Drop 01)</strong><br>
+            Wenn du dich für die Liste einträgst, verarbeite ich deine E-Mail-Adresse, um dich über Drops und Neuigkeiten von INSHAPE MIND zu informieren. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Die Anmeldung erfolgt im Double-Opt-In-Verfahren: Du erhältst zuerst eine Bestätigungs-E-Mail und wirst erst nach Klick auf den Bestätigungslink in den Verteiler aufgenommen. Zum Nachweis speichern wir Zeitpunkt der Anmeldung und Bestätigung sowie die dabei genutzte IP-Adresse. Die Adresse wird nur für den Newsletter verwendet und bis zu deinem Widerruf gespeichert. Du kannst die Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, z. B. über den Abmeldelink in jeder E-Mail oder per Nachricht an inshapemind@outlook.com. Der Versand erfolgt über Brevo (Sendinblue GmbH, Köpenicker Straße 126, 10179 Berlin, bzw. Brevo, Paris, Frankreich), mit dem ein Auftragsverarbeitungsvertrag besteht. Deine Eingabe wird dafür über eine serverseitige Funktion bei Vercel an Brevo weitergeleitet. Mehr dazu: brevo.com/legal/privacypolicy. Damit das Anmelde-Fenster nach einem Schließen nicht sofort wieder erscheint, wird in deinem Browser ein kleiner Eintrag (localStorage) gespeichert; er enthält keine persönlichen Daten.<br><br>
+
+            <strong>10. Änderungen</strong><br>
+            Diese Datenschutzerklärung kann bei Weiterentwicklung der Anwendung (z.B. Hinzufügen von Tracking) angepasst werden.
                 `
             },
             en: {
@@ -216,7 +241,7 @@
             <strong>1. Data Controller</strong><br>
             Tyrone Kreim, Oidtmannhof 4, 41812 Erkelenz, Germany, inshapemind@outlook.com<br><br>
             <strong>2. Which data is collected</strong><br>
-            This application (Built Not Born Blueprint) itself does not collect, store, or transmit any personal data. Inputs in the calculators (weight, height, age, etc.) are processed exclusively locally in your browser and are not saved or transmitted anywhere.<br><br>
+            This application (Built Not Born Blueprint) itself does not collect, store, or transmit any personal data – except for the voluntary newsletter sign-up (see section 9). Inputs in the calculators (weight, height, age, etc.) are processed exclusively locally in your browser and are not saved or transmitted anywhere.<br><br>
             <strong>3. Payment Processing</strong><br>
             Purchases are processed via the external provider Gumroad. When making a purchase, your data (e.g., name, email address, payment details) is processed directly by Gumroad. Its privacy policy applies: gumroad.com/privacy<br><br>
             <strong>4. Cookies and Tracking</strong><br>
@@ -227,7 +252,10 @@
             This website participates in the Amazon EU Associates Program. Affiliate links to Amazon are integrated on our pages. If you click on such a link and make a purchase on Amazon, we receive an advertising fee (commission). Amazon thereby learns that you came from our site and may set cookies to track the origin of the order. Further information on data usage by Amazon can be found in Amazon's privacy policy: amazon.de/privacy The links are marked with * and labelled as advertising.<br><br>
             <strong>7. Your Rights</strong><br>
             You have the right to access, rectification, erasure, and restriction of processing of your data at any time, as well as the right to lodge a complaint with a data protection supervisory authority. Contact: inshapemind@outlook.com<br><br>
-            <strong>8. Changes</strong><br>
+            <strong>9. Newsletter (Drop 01)</strong><br>
+            If you sign up for the list, I process your email address to inform you about drops and news from INSHAPE MIND. The legal basis is your consent (Art. 6(1)(a) GDPR). Sign-up uses double opt-in: you first receive a confirmation email and are only added to the list after clicking the confirmation link. As proof, we store the time of sign-up and confirmation and the IP address used. Your address is used only for the newsletter and stored until you withdraw consent. You can withdraw consent at any time with effect for the future, e.g. via the unsubscribe link in every email or by writing to inshapemind@outlook.com. Emails are sent via Brevo (Sendinblue GmbH, Köpenicker Straße 126, 10179 Berlin, Germany / Brevo, Paris, France), with whom a data processing agreement is in place. Your input is forwarded to Brevo through a server-side function hosted at Vercel. More: brevo.com/legal/privacypolicy. So the sign-up window does not reappear immediately after you close it, a small entry (localStorage) is stored in your browser; it contains no personal data.<br><br>
+
+            <strong>10. Changes</strong><br>
             This privacy policy may be adapted as the application evolves.
                 `
             },
@@ -250,7 +278,7 @@
             <strong>1. Responsable</strong><br>
             Tyrone Kreim, Oidtmannhof 4, 41812 Erkelenz, Alemania, inshapemind@outlook.com<br><br>
             <strong>2. Qué datos se recopilan</strong><br>
-            Esta aplicación (Built Not Born Blueprint) no recopila, almacena ni transmite datos personales por sí misma. Las entradas en las calculadoras (peso, altura, edad, etc.) se procesan exclusivamente de forma local en tu navegador.<br><br>
+            Esta aplicación (Built Not Born Blueprint) no recopila, almacena ni transmite datos personales por sí misma, salvo el registro voluntario al boletín (véase el punto 9). Las entradas en las calculadoras (peso, altura, edad, etc.) se procesan exclusivamente de forma local en tu navegador.<br><br>
             <strong>3. Procesamiento de Pagos</strong><br>
             Las compras se procesan a través del proveedor externo Gumroad. Se aplica su política de privacidad: gumroad.com/privacy<br><br>
             <strong>4. Cookies y Seguimiento</strong><br>
@@ -261,7 +289,10 @@
             Este sitio web participa en el Programa de Afiliados de Amazon EU. Si haces clic en dicho enlace y realizas una compra en Amazon, recibimos una comisión. Amazon sabe que llegaste desde nuestra página y puede utilizar cookies para rastrear el pedido. Más información: amazon.es/privacy Los enlaces están marcados con * e identificados como publicidad.<br><br>
             <strong>7. Tus Derechos</strong><br>
             Tienes derecho al acceso, rectificación, supresión y limitación del tratamiento de tus datos en cualquier momento. Contacto: inshapemind@outlook.com<br><br>
-            <strong>8. Cambios</strong><br>
+            <strong>9. Boletín (Drop 01)</strong><br>
+            Si te apuntas a la lista, trato tu dirección de correo electrónico para informarte sobre drops y novedades de INSHAPE MIND. La base jurídica es tu consentimiento (art. 6.1.a RGPD). El registro se hace mediante doble opt-in: primero recibes un email de confirmación y solo entras en la lista tras hacer clic en el enlace. Como prueba guardamos la hora del registro y de la confirmación y la dirección IP utilizada. Tu dirección se usa solo para el boletín y se conserva hasta que retires tu consentimiento. Puedes retirarlo en cualquier momento con efecto futuro, por ejemplo con el enlace de baja de cada email o escribiendo a inshapemind@outlook.com. El envío se realiza a través de Brevo (Sendinblue GmbH, Köpenicker Straße 126, 10179 Berlín, Alemania / Brevo, París, Francia), con quien existe un contrato de encargado del tratamiento. Tus datos se transmiten a Brevo mediante una función de servidor alojada en Vercel. Más información: brevo.com/legal/privacypolicy. Para que la ventana de registro no vuelva a aparecer enseguida tras cerrarla, se guarda una pequeña entrada (localStorage) en tu navegador; no contiene datos personales.<br><br>
+
+            <strong>10. Cambios</strong><br>
             Esta política de privacidad puede ser adaptada a medida que la aplicación evolucione.
                 `
             },
@@ -284,7 +315,7 @@
             <strong>1. Responsable</strong><br>
             Tyrone Kreim, Oidtmannhof 4, 41812 Erkelenz, Allemagne, inshapemind@outlook.com<br><br>
             <strong>2. Quelles données sont collectées</strong><br>
-            Cette application (Built Not Born Blueprint) ne collecte, ne stocke ni ne transmet aucune donnée personnelle elle-même. Les saisies dans les calculatrices (poids, taille, âge, etc.) sont traitées exclusivement localement dans votre navigateur.<br><br>
+            Cette application (Built Not Born Blueprint) ne collecte, ne stocke ni ne transmet aucune donnée personnelle elle-même, hormis l'inscription volontaire à la newsletter (voir point 9). Les saisies dans les calculatrices (poids, taille, âge, etc.) sont traitées exclusivement localement dans votre navigateur.<br><br>
             <strong>3. Traitement des paiements</strong><br>
             Les achats sont traités via le fournisseur externe Gumroad. Sa politique de confidentialité s'applique : gumroad.com/privacy<br><br>
             <strong>4. Cookies et Suivi</strong><br>
@@ -295,7 +326,10 @@
             Ce site participe au Programme Partenaires d'Amazon EU. Si vous cliquez sur un tel lien et effectuez un achat sur Amazon, nous recevons une commission. Amazon apprend ainsi que vous venez de notre site et peut utiliser des cookies pour retracer la commande. Informations : amazon.fr/privacy Les liens sont signalés par * et identifiés comme publicité.<br><br>
             <strong>7. Vos Droits</strong><br>
             Vous avez le droit à tout moment d'accéder, de rectifier, de supprimer et de limiter le traitement de vos données. Contact : inshapemind@outlook.com<br><br>
-            <strong>8. Modifications</strong><br>
+            <strong>9. Newsletter (Drop 01)</strong><br>
+            Si tu t'inscris à la liste, je traite ton adresse e-mail pour t'informer des drops et des nouveautés d'INSHAPE MIND. La base juridique est ton consentement (art. 6, par. 1, point a RGPD). L'inscription se fait par double opt-in : tu reçois d'abord un e-mail de confirmation et n'es ajouté à la liste qu'après avoir cliqué sur le lien. Comme preuve, nous enregistrons la date de l'inscription et de la confirmation ainsi que l'adresse IP utilisée. Ton adresse n'est utilisée que pour la newsletter et conservée jusqu'à retrait de ton consentement. Tu peux le retirer à tout moment avec effet pour l'avenir, par exemple via le lien de désinscription présent dans chaque e-mail ou en écrivant à inshapemind@outlook.com. L'envoi est assuré par Brevo (Sendinblue GmbH, Köpenicker Straße 126, 10179 Berlin, Allemagne / Brevo, Paris, France), avec qui un contrat de sous-traitance est en place. Ta saisie est transmise à Brevo via une fonction côté serveur hébergée chez Vercel. En savoir plus : brevo.com/legal/privacypolicy. Pour que la fenêtre d'inscription ne réapparaisse pas aussitôt après fermeture, une petite entrée (localStorage) est enregistrée dans ton navigateur ; elle ne contient aucune donnée personnelle.<br><br>
+
+            <strong>10. Modifications</strong><br>
             Cette politique de confidentialité peut être adaptée au fur et à mesure que l'application évolue.
                 `
             }
@@ -334,6 +368,19 @@
                 rec_button: "View on Amazon*",
                 rec_disclaimer: "Advertising: This page contains affiliate links (*). As an Amazon Associate I earn from qualifying purchases.",
                 social_title: "Follow INSHAPE MIND",
+                nl_eyebrow: "CLOTHING DROP",
+                nl_title: "DROP 01.<br>FIRST COME, FIRST SERVED.",
+                nl_sub: "Limited pieces. The list gets access first.",
+                nl_button: "JOIN THE LIST",
+                nl_placeholder: "Your email",
+                nl_consent: "By signing up you agree to receive emails from INSHAPE MIND. Unsubscribe anytime. We'll send a confirmation email first.",
+                nl_privacy: "Privacy Policy",
+                nl_success: "Almost there – confirm your email.",
+                nl_success_sub: "We just sent you a confirmation link. Check your spam folder if you don't see it.",
+                nl_err_invalid: "Please enter a valid email address.",
+                nl_err_generic: "That didn't work. Please try again in a moment.",
+                nl_close: "Close",
+                nl_footer: "Drop 01 List",
             },
             de: {
                 headline: "BUILT <span class='not-text'>NOT</span> BORN",
@@ -367,6 +414,19 @@
                 rec_button: "Bei Amazon ansehen*",
                 rec_disclaimer: "Werbung: Diese Seite enthält Affiliate-Links (*). Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.",
                 social_title: "Folge INSHAPE MIND",
+                nl_eyebrow: "KLAMOTTEN-DROP",
+                nl_title: "DROP 01.<br>WER ZUERST KOMMT.",
+                nl_sub: "Begrenzte Stückzahl. Die Liste bekommt zuerst Zugang.",
+                nl_button: "AUF DIE LISTE",
+                nl_placeholder: "Deine E-Mail",
+                nl_consent: "Mit der Anmeldung willst du E-Mails von INSHAPE MIND erhalten. Abmeldung jederzeit möglich. Du bekommst zuerst eine Bestätigungs-Mail.",
+                nl_privacy: "Datenschutz",
+                nl_success: "Fast geschafft – bestätige deine E-Mail.",
+                nl_success_sub: "Wir haben dir gerade einen Bestätigungslink geschickt. Schau auch im Spam-Ordner nach.",
+                nl_err_invalid: "Bitte gib eine gültige E-Mail-Adresse ein.",
+                nl_err_generic: "Das hat nicht geklappt. Bitte versuch es gleich nochmal.",
+                nl_close: "Schließen",
+                nl_footer: "Drop-01-Liste",
             },
             es: {
                 headline: "BUILT <span class='not-text'>NOT</span> BORN",
@@ -400,6 +460,19 @@
                 rec_button: "Ver en Amazon*",
                 rec_disclaimer: "Publicidad: esta página contiene enlaces de afiliados (*). Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.",
                 social_title: "Sigue a INSHAPE MIND",
+                nl_eyebrow: "DROP DE ROPA",
+                nl_title: "DROP 01.<br>QUIEN LLEGA PRIMERO, ENTRA PRIMERO.",
+                nl_sub: "Piezas limitadas. La lista tiene acceso primero.",
+                nl_button: "UNIRME A LA LISTA",
+                nl_placeholder: "Tu email",
+                nl_consent: "Al suscribirte aceptas recibir emails de INSHAPE MIND. Puedes darte de baja cuando quieras. Primero te enviaremos un email de confirmación.",
+                nl_privacy: "Política de Privacidad",
+                nl_success: "Casi listo – confirma tu email.",
+                nl_success_sub: "Te acabamos de enviar un enlace de confirmación. Revisa también la carpeta de spam.",
+                nl_err_invalid: "Introduce un email válido.",
+                nl_err_generic: "No ha funcionado. Inténtalo de nuevo en un momento.",
+                nl_close: "Cerrar",
+                nl_footer: "Lista Drop 01",
             },
             fr: {
                 headline: "BUILT <span class='not-text'>NOT</span> BORN",
@@ -433,6 +506,19 @@
                 rec_button: "Voir sur Amazon*",
                 rec_disclaimer: "Publicité : cette page contient des liens d'affiliation (*). En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.",
                 social_title: "Suis INSHAPE MIND",
+                nl_eyebrow: "DROP VÊTEMENTS",
+                nl_title: "DROP 01.<br>PREMIER ARRIVÉ, PREMIER SERVI.",
+                nl_sub: "Quantités limitées. La liste a accès en premier.",
+                nl_button: "REJOINS LA LISTE",
+                nl_placeholder: "Ton e-mail",
+                nl_consent: "En t'inscrivant, tu acceptes de recevoir des e-mails d'INSHAPE MIND. Désinscription possible à tout moment. Tu recevras d'abord un e-mail de confirmation.",
+                nl_privacy: "Politique de confidentialité",
+                nl_success: "Presque fini – confirme ton e-mail.",
+                nl_success_sub: "Nous venons de t'envoyer un lien de confirmation. Regarde aussi dans tes spams.",
+                nl_err_invalid: "Saisis une adresse e-mail valide.",
+                nl_err_generic: "Ça n'a pas marché. Réessaie dans un instant.",
+                nl_close: "Fermer",
+                nl_footer: "Liste Drop 01",
             }
         };
 
@@ -445,6 +531,15 @@
                     el.innerHTML = translations[lang][key];
                 }
             });
+            document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+                const t = translations[lang] && translations[lang][el.getAttribute('data-i18n-ph')];
+                if (t) el.setAttribute('placeholder', t);
+            });
+            document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+                const t = translations[lang] && translations[lang][el.getAttribute('data-i18n-aria')];
+                if (t) el.setAttribute('aria-label', t);
+            });
+            window.__lang = lang;
             // Update active flag opacity
             const flags = document.querySelectorAll('.lang-flags span');
             flags.forEach(f => f.style.opacity = '0.4');
@@ -483,6 +578,91 @@
             section.style.display = 'block';
             window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
         }
+
+        // ===== Newsletter pop-up (Drop 01) =====
+        (function () {
+            const modal = document.getElementById('nl-modal');
+            const backdrop = document.getElementById('nl-backdrop');
+            const form = document.getElementById('nl-form');
+            const email = document.getElementById('nl-email');
+            const errBox = document.getElementById('nl-error');
+            const btn = document.getElementById('nl-submit');
+            const success = document.getElementById('nl-success');
+            const KEY_DISMISS = 'nl_dismissed_at', KEY_DONE = 'nl_done';
+            const SNOOZE_MS = 14 * 24 * 60 * 60 * 1000;
+            let opened = false, lastFocus = null;
+
+            function store(get, k, v) {
+                try { return get ? localStorage.getItem(k) : localStorage.setItem(k, v); } catch (e) { return null; }
+            }
+            function t(key) {
+                const l = window.__lang || 'en';
+                return (translations[l] && translations[l][key]) || translations.en[key];
+            }
+            function suppressed() {
+                if (store(true, KEY_DONE)) return true;
+                const d = parseInt(store(true, KEY_DISMISS) || '0', 10);
+                return d && Date.now() - d < SNOOZE_MS;
+            }
+            function openModal(force) {
+                if (opened) return;
+                if (!force && suppressed()) return;
+                opened = true;
+                lastFocus = document.activeElement;
+                backdrop.hidden = false; modal.hidden = false;
+                requestAnimationFrame(() => { backdrop.classList.add('show'); modal.classList.add('show'); });
+                setTimeout(() => { if (!success.hidden || window.matchMedia('(pointer: coarse)').matches) return; email.focus({ preventScroll: true }); }, 250); // auf Touch-Geräten kein Auto-Fokus (sonst springt die Tastatur auf)
+            }
+            function closeModal() {
+                if (!opened) return;
+                opened = false;
+                backdrop.classList.remove('show'); modal.classList.remove('show');
+                setTimeout(() => { backdrop.hidden = true; modal.hidden = true; }, 250);
+                if (success.hidden) store(false, KEY_DISMISS, String(Date.now()));
+                if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+            }
+            function showError(msg) { errBox.textContent = msg; errBox.hidden = false; }
+
+            // Trigger: once the visitor has scrolled ~35% of the page
+            function onScroll() {
+                const doc = document.documentElement;
+                const max = doc.scrollHeight - window.innerHeight;
+                if (max > 0 && window.scrollY / max > 0.35) {
+                    window.removeEventListener('scroll', onScroll);
+                    openModal(false);
+                }
+            }
+            window.addEventListener('scroll', onScroll, { passive: true });
+            if (/[?&]nl=1\b/.test(location.search)) window.addEventListener('load', () => openModal(true)); // test link: ?nl=1
+
+            document.getElementById('nl-close').addEventListener('click', closeModal);
+            backdrop.addEventListener('click', closeModal);
+            document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+            document.getElementById('nl-open').addEventListener('click', e => { e.preventDefault(); openModal(true); });
+            document.getElementById('nl-privacy').addEventListener('click', e => { e.preventDefault(); closeModal(); showLegal('datenschutz'); });
+
+            form.addEventListener('submit', async e => {
+                e.preventDefault();
+                errBox.hidden = true;
+                const val = email.value.trim();
+                if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)) { showError(t('nl_err_invalid')); email.focus(); return; }
+                btn.disabled = true; btn.classList.add('loading');
+                try {
+                    const res = await fetch('/api/subscribe', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ email: val, website: document.getElementById('nl-hp').value, lang: window.__lang || 'en' })
+                    });
+                    if (!res.ok) throw new Error('http ' + res.status);
+                    form.hidden = true; success.hidden = false;
+                    store(false, KEY_DONE, '1');
+                } catch (err) {
+                    showError(t('nl_err_generic'));
+                } finally {
+                    btn.disabled = false; btn.classList.remove('loading');
+                }
+            });
+        })();
 
         window.onload = () => {
             const userLang = navigator.language || navigator.userLanguage;
