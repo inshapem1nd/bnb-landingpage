@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>You're on the list – INSHAPE MIND</title>
+    <link rel="preload" href="fonts/oswald-700.woff" as="font" type="font/woff" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .done { min-height: 70vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem 1.25rem; }
+        .done .nl-eyebrow { margin-bottom: 1rem; }
+        .done .headline { margin-bottom: .8rem; }
+        .done p.lead { color: var(--text-secondary); max-width: 460px; margin: 0 auto 1.8rem; }
+        .done .cta-button { background: #E6D5B8; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">INSHAPE MIND</div>
+        <div class="lang-flags">
+            <span onclick="setLang('en')" title="English">🇬🇧</span>
+            <span onclick="setLang('de')" title="Deutsch">🇩🇪</span>
+            <span onclick="setLang('es')" title="Español">🇪🇸</span>
+            <span onclick="setLang('fr')" title="Français">🇫🇷</span>
+        </div>
+    </header>
+    <main class="done">
+        <p class="nl-eyebrow" data-k="eyebrow">CONFIRMED</p>
+        <h1 class="headline" data-k="title">YOU'RE ON THE LIST.</h1>
+        <p class="lead" data-k="lead">When Drop 01 goes live, you get access first. Keep an eye on your inbox.</p>
+        <a class="cta-button" href="/" data-k="back">Back to the page</a>
+    </main>
+    <footer class="footer"><p>&copy; 2026 INSHAPE MIND</p></footer>
+    <script>
+        const T = {
+            en: { eyebrow: "CONFIRMED", title: "YOU'RE ON THE LIST.", lead: "When Drop 01 goes live, you get access first. Keep an eye on your inbox.", back: "Back to the page" },
+            de: { eyebrow: "BESTÄTIGT", title: "DU BIST AUF DER LISTE.", lead: "Wenn Drop 01 live geht, bekommst du zuerst Zugang. Behalte dein Postfach im Auge.", back: "Zurück zur Seite" },
+            es: { eyebrow: "CONFIRMADO", title: "ESTÁS EN LA LISTA.", lead: "Cuando salga el Drop 01, tendrás acceso primero. Pendiente de tu bandeja de entrada.", back: "Volver a la página" },
+            fr: { eyebrow: "CONFIRMÉ", title: "TU ES SUR LA LISTE.", lead: "Quand le Drop 01 sortira, tu auras accès en premier. Garde un œil sur ta boîte mail.", back: "Retour au site" }
+        };
+        function setLang(l) {
+            document.documentElement.lang = l;
+            document.querySelectorAll('[data-k]').forEach(el => { el.textContent = T[l][el.dataset.k]; });
+            document.querySelectorAll('.lang-flags span').forEach((f, i) => f.style.opacity = (['en','de','es','fr'][i] === l) ? '1' : '0.4');
+        }
+        const n = (navigator.language || 'en').slice(0, 2);
+        setLang(T[n] ? n : 'en');
+    </script>
+</body>
+</html>
