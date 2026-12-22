@@ -48,8 +48,8 @@ window.I18N = {
         bp_nutrition: ['Nutrition', 'Ernährung', 'Nutrition', 'Nutrición'],
         bp_mindset: ['Mindset', 'Mindset', 'Mental', 'Mentalidad'],
         bp_text: ['Calorie and protein calculator included. EN, DE, FR, ES.', 'Kalorien- und Proteinrechner inklusive. EN, DE, FR, ES.', 'Calculateur de calories et de protéines inclus. EN, DE, FR, ES.', 'Calculadora de calorías y proteínas incluida. EN, DE, FR, ES.'],
-        bp_buy: ['Get it on Gumroad · €15.00', 'Auf Gumroad holen · 15,00 €', 'L’obtenir sur Gumroad · 15,00 €', 'Conseguir en Gumroad · 15,00 €'],
-        bp_price: ['One-time payment €15.00 (in Germany, incl. VAT) · 14-day refund', 'Einmalig 15,00 € (in Deutschland, inkl. MwSt.) · 14 Tage Rückerstattung', 'Paiement unique 15,00 € (en Allemagne, TVA incluse) · remboursement sous 14 jours', 'Pago único 15,00 € (en Alemania, IVA incluido) · reembolso en 14 días'],
+        bp_buy: ['Get it on Gumroad · €14.99', 'Auf Gumroad holen · 14,99 €', 'L’obtenir sur Gumroad · 14,99 €', 'Conseguir en Gumroad · 14,99 €'],
+        bp_price: ['One-time payment €14.99 (in Germany, incl. VAT) · 14-day refund. Tax and final price can vary by country and are shown at checkout.', 'Einmalig 14,99 € (in Deutschland, inkl. MwSt.) · 14 Tage Rückerstattung. Steuer und Endpreis können je nach Land abweichen und stehen im Checkout.', 'Paiement unique 14,99 € (en Allemagne, TVA incluse) · remboursement sous 14 jours. La taxe et le prix final peuvent varier selon le pays et sont affichés au moment du paiement.', 'Pago único 14,99 € (en Alemania, IVA incluido) · reembolso en 14 días. Los impuestos y el precio final pueden variar según el país y se muestran al pagar.'],
 
         // About
         about_creed: ['Your thoughts shape you.<br>Your habits build you.<br>And your choices define you.', 'Deine Gedanken formen dich.<br>Deine Gewohnheiten bauen dich auf.<br>Und deine Entscheidungen machen dich aus.', 'Tes pensées te façonnent.<br>Tes habitudes te construisent.<br>Et tes choix te définissent.', 'Tus pensamientos te forman.<br>Tus hábitos te construyen.<br>Y tus decisiones te definen.'],
