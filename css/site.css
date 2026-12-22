@@ -147,9 +147,9 @@ button { cursor: pointer; }
     -webkit-mask-image: linear-gradient(#000 58%, transparent 92%); mask-image: linear-gradient(#000 58%, transparent 92%);
 }
 /* B: Foto mit Hintergrund hinter der Wortmarke, alle Ränder weich ausgeblendet */
-.hero-b .hero-mark { z-index: 1; }
-.hero-b .hero-card { z-index: 2; }
-.hero-b .hero-figure {
+.hero-b .hero-mark, .hero-std .hero-mark { z-index: 1; }
+.hero-b .hero-card, .hero-std .hero-card { z-index: 2; }
+.hero-b .hero-figure, .hero-std .hero-figure {
     top: 292px; width: 440px;
     -webkit-mask-image: linear-gradient(to right, transparent 4%, #000 34%, #000 66%, transparent 96%), linear-gradient(transparent, #000 20%, #000 45%, transparent 73%);
     -webkit-mask-composite: source-in;
@@ -161,7 +161,7 @@ button { cursor: pointer; }
 .hero-c .hero-mark { top: 100px; width: 232px; }
 .hero-c .hero-figure { top: 188px; width: 404px; }
 /* D: wie C, aber "INSHAPE MIND" in einer Zeile hinter der Figur */
-.mark-line, .hero-d .hero-mark svg:first-child { display: none; }
+.mark-line, .mark-split, .hero-d .hero-mark svg:first-child { display: none; }
 .hero-d .mark-line { display: block; }
 .hero-d { background: radial-gradient(ellipse 320px 340px at 50% 230px, #5c5c5c 0, #4a4a4a 28%, #2a2a2a 58%, #111 82%, transparent), var(--bg); }
 .hero-d .hero-mark { top: 104px; }
@@ -306,6 +306,12 @@ button { cursor: pointer; }
     .hero-d { background: radial-gradient(ellipse 720px 540px at 50% 380px, #5c5c5c 0, #4a4a4a 28%, #2a2a2a 58%, #111 82%, transparent), var(--bg); }
     .hero-d .hero-mark { top: 120px; max-width: 1032px; }
     .hero-d .hero-figure { width: 740px; top: 150px; -webkit-mask-image: linear-gradient(#000 58%, transparent 80%); mask-image: linear-gradient(#000 58%, transparent 80%); }
+    /* Standard ab 800 px: INSHAPE und MIND links und rechts der Kapuze auf Nackenhöhe, alles skaliert mit der Figur */
+    .hero-std { --fig: min(740px, 54vw); --fig-top: 48px; height: calc(var(--fig-top) + var(--fig) * 1.21); background: radial-gradient(ellipse calc(var(--fig) * 1.05) calc(var(--fig) * .78) at 50% calc(var(--fig-top) + var(--fig) * .4), #5c5c5c 0, #4a4a4a 28%, #2a2a2a 58%, #111 82%, transparent), var(--bg); }
+    .hero-std .hero-mark { z-index: auto; top: calc(var(--fig-top) + var(--fig) * .2297); width: calc(var(--fig) * 1.7442); max-width: none; }
+    .hero-std .hero-mark svg:first-child { display: none; }
+    .hero-std .mark-split { display: block; }
+    .hero-std .hero-figure { top: var(--fig-top); width: var(--fig); -webkit-mask-image: linear-gradient(#000 55%, transparent 80%); mask-image: linear-gradient(#000 55%, transparent 80%); }
     .hero-card { bottom: 32px; }
     .home-section { padding-top: 56px; }
     .teaser { height: 320px; padding: 28px; font-size: 18px; }
