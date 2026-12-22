@@ -167,7 +167,10 @@ button { cursor: pointer; }
 .video-link { display: flex; align-items: center; min-height: 44px; padding: 0 6px; font-size: 13px; }
 /* Laufendes Video: volle Breite, damit es am Handy groß genug ist */
 .video.playing { grid-column: 1 / -1; width: 100%; max-width: 380px; margin: 0 auto; }
-.video.playing .video-note { display: none; }
+.video.playing .video-note, .video.playing .video-play { display: none; }
+.video { scroll-margin: 90px 0 16px; }
+.video-close { display: none; }
+.video.playing .video-close { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 44px; margin-bottom: 8px; border: 0; border-radius: 16px; background: #fff; color: #050506; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
 .video iframe { display: block; width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 16px; background: #000; }
 .socials { display: flex; justify-content: center; gap: 14px; margin-top: 18px; }
 .socials a { display: flex; align-items: center; justify-content: center; width: 54px; height: 54px; border-radius: 27px; color: #fff; }

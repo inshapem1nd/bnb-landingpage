@@ -188,17 +188,32 @@
     if (onHome && (/[?&]nl=1\b/.test(location.search) || location.hash === '#drop')) openNl();
 
     /* ---------- Videos: TikTok und Instagram erst nach dem Antippen laden ---------- */
-    $$('.video').forEach(box => {
+    const videos = $$('.video');
+    const closeVideo = box => {
+        const frame = $('iframe', box);
+        if (!frame) return;
+        frame.remove(); // beendet auch Wiedergabe und Ton
+        box.classList.remove('playing');
+    };
+    videos.forEach(box => {
         const play = $('.video-play', box);
+        const close = $('.video-close', box);
         play.addEventListener('click', () => {
+            videos.forEach(closeVideo); // nie zwei Videos gleichzeitig
             const frame = document.createElement('iframe');
             frame.src = box.dataset.embed;
             frame.title = play.getAttribute('aria-label');
             frame.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
             frame.referrerPolicy = 'strict-origin-when-cross-origin';
             box.classList.add('playing');
-            play.replaceWith(frame);
-            frame.focus();
+            play.after(frame);
+            close.focus({ preventScroll: true });
+            box.scrollIntoView({ block: 'start' }); // Schließen-Knopf immer sichtbar
+        });
+        close.addEventListener('click', () => {
+            closeVideo(box);
+            play.focus({ preventScroll: true });
+            box.scrollIntoView({ block: 'nearest' });
         });
     });
 

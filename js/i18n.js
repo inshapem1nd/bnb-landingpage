@@ -20,6 +20,7 @@ window.I18N = {
         hero_sub: ['Coming soon. Be first.', 'Kommt bald. Sei zuerst dabei.', 'Bientôt disponible. Sois parmi les premiers.', 'Muy pronto. Sé de los primeros.'],
         view_collection: ['View the collection', 'Zur Kollektion', 'Voir la collection', 'Ver la colección'],
         on_social: ['On social', 'Auf Social Media', 'Sur les réseaux', 'En redes'],
+        close_video: ['Close video', 'Video schließen', 'Fermer la vidéo', 'Cerrar el vídeo'],
         play_tiktok: ['Play video from TikTok', 'Video von TikTok abspielen', 'Lire la vidéo TikTok', 'Reproducir el vídeo de TikTok'],
         note_tiktok: ['Tap to load the video from TikTok. Data such as your IP address is then sent to TikTok.', 'Beim Antippen lädt das Video von TikTok. Dabei gehen Daten wie deine IP-Adresse an TikTok.', 'En touchant l’image, la vidéo est chargée depuis TikTok. Des données comme ton adresse IP sont alors transmises à TikTok.', 'Al tocar, el vídeo se carga desde TikTok. Se envían datos como tu dirección IP a TikTok.'],
         open_tiktok: ['Open on TikTok', 'Auf TikTok öffnen', 'Ouvrir sur TikTok', 'Abrir en TikTok'],
