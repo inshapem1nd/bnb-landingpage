@@ -3,10 +3,10 @@
     'use strict';
 
     const COLOURS = [
+        { key: 'black', bg: '#050506', img: '/img/hoodie-schwarz.png' },
         { key: 'red', bg: '#3A0A0F', img: '/img/hoodie-rot.png' },
         { key: 'green', bg: '#0C2517', img: '/img/hoodie-gruen.png' },
-        { key: 'blue', bg: '#0B1738', img: '/img/hoodie-blau.png' },
-        { key: 'black', bg: '#3A3A3D', img: '/img/hoodie-schwarz.png' }
+        { key: 'blue', bg: '#0B1738', img: '/img/hoodie-blau.png' }
     ];
     const stage = document.querySelector('.stage');
     const main = document.getElementById('hoodie-main');
@@ -32,6 +32,7 @@
         main.src = COLOURS[next].img;
         current = next;
         document.body.style.setProperty('--drop-bg', COLOURS[next].bg);
+        stage.dataset.show = COLOURS[next].key;
         label();
         if (calm.matches || !main.animate) return;
 

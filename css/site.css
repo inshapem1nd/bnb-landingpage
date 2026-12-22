@@ -185,14 +185,14 @@ button { cursor: pointer; }
 .c-red { background: #8E1B24; }
 .c-green { background: #245C3C; }
 .c-blue { background: #2446A0; }
-.c-black { background: #141416; }
+.c-black { background: #050506; }
 .dots .c-black { box-shadow: 0 0 0 1px rgba(255,255,255,.45); }
 .decide { padding: 22px; margin-top: 14px; }
 .decide h2 { font-size: 22px; font-weight: 600; }
 .decide p { font-size: 13px; color: var(--text-2); margin: 6px 0 16px; }
 
 /* ---------- Hoodie-Farben ---------- */
-.page-hoodie { background: var(--drop-bg, #3A0A0F); transition: background-color .7s; }
+.page-hoodie { background: var(--drop-bg, #050506); transition: background-color .7s; }
 .stage {
     position: relative; overflow: hidden; touch-action: pan-y;
     height: 100vh; height: 100svh; min-height: 640px; max-height: 1000px; margin-top: -66px;
@@ -203,12 +203,16 @@ button { cursor: pointer; }
 .stage-title h1 { font-size: 52px; line-height: 1.1; font-weight: 800; }
 .stage-title p { font-size: 13px; letter-spacing: .25em; line-height: 1.4; text-transform: uppercase; }
 .stage-hoodie { position: absolute; left: 0; right: 0; top: 180px; bottom: 176px; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle closest-side at 50% 50%, rgba(255,255,255,.2), rgba(255,255,255,0)); }
-.stage-hoodie img { width: auto; height: 100%; max-height: 352px; max-width: 330px; object-fit: contain; }
+/* Schwarz auf Schwarz: helleres Studiolicht hinter dem Hoodie */
+.stage-hoodie::before { content: ""; position: absolute; left: 50%; top: 50%; width: 560px; height: 520px; transform: translate(-50%, -50%); background: radial-gradient(closest-side, rgba(255,255,255,.34), rgba(255,255,255,.26) 35%, rgba(255,255,255,.12) 68%, rgba(255,255,255,0)); opacity: 0; transition: opacity .7s; }
+.stage[data-show="black"] .stage-hoodie::before { opacity: 1; }
+.stage-hoodie img { position: relative; width: auto; height: 100%; max-height: 352px; max-width: 330px; object-fit: contain; }
 .stage-prev { position: absolute; right: 14px; bottom: 166px; width: 62px; height: 72px; border-radius: 18px; }
 .stage-prev-img { position: absolute; right: 20px; bottom: 173px; width: 50px; height: 58px; object-fit: contain; }
-.stage-panel { position: absolute; left: 14px; right: 14px; bottom: 14px; border-radius: 30px; padding: 14px; }
+.stage-panel { position: absolute; z-index: 1; left: 14px; right: 14px; bottom: 14px; border-radius: 30px; padding: 14px; }
 .swatches { display: flex; align-items: center; gap: 12px; padding: 0 2px; margin-bottom: 14px; font-size: 13px; }
 .swatches button { width: 48px; height: 48px; border-radius: 24px; border: 3px solid rgba(255,255,255,.15); padding: 0; }
+.swatches .c-black { border-color: rgba(255,255,255,.35); }
 .swatches button[aria-pressed="true"] { border-color: #fff; }
 
 /* ---------- Blueprint ---------- */
@@ -326,6 +330,7 @@ button { cursor: pointer; }
     .stage-title { top: 60px; left: 24px; }
     .stage-title p { font-size: 14px; }
     .stage-hoodie { top: 150px; bottom: 190px; background: radial-gradient(circle closest-side at 50% 50%, rgba(255,255,255,.22), rgba(255,255,255,0)); }
+    .stage-hoodie::before { width: 960px; height: 860px; }
     .stage-hoodie img { max-height: 620px; max-width: 580px; }
     .stage-panel { left: 50%; right: auto; width: 440px; bottom: 24px; transform: translateX(-50%); }
     .stage-prev { right: auto; left: calc(50% + 236px); bottom: 24px; width: 92px; height: 106px; }
