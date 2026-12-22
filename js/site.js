@@ -204,7 +204,7 @@
         }
     });
 
-    /* ---------- Videos: TikTok und Instagram erst nach dem Antippen laden ---------- */
+    /* ---------- Videos: Instagram erst nach dem Antippen laden ---------- */
     const videos = $$('.video');
     const closeVideo = box => {
         const frame = $('iframe', box);
