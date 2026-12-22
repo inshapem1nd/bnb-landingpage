@@ -160,6 +160,12 @@ button { cursor: pointer; }
 .hero-c { background: radial-gradient(ellipse 300px 330px at 50% 270px, #5c5c5c 0, #4a4a4a 28%, #2a2a2a 58%, #111 82%, transparent), var(--bg); }
 .hero-c .hero-mark { top: 100px; width: 232px; }
 .hero-c .hero-figure { top: 188px; width: 404px; }
+/* D: wie C, aber "INSHAPE MIND" in einer Zeile hinter der Figur */
+.mark-line, .hero-d .hero-mark svg:first-child { display: none; }
+.hero-d .mark-line { display: block; }
+.hero-d { background: radial-gradient(ellipse 320px 340px at 50% 230px, #5c5c5c 0, #4a4a4a 28%, #2a2a2a 58%, #111 82%, transparent), var(--bg); }
+.hero-d .hero-mark { top: 104px; }
+.hero-d .hero-figure { top: 100px; width: 430px; -webkit-mask-image: linear-gradient(#000 68%, transparent 97%); mask-image: linear-gradient(#000 68%, transparent 97%); }
 .hero-card { position: absolute; left: 50%; bottom: 18px; width: calc(100% - 28px); max-width: 420px; transform: translateX(-50%); border-radius: 26px; padding: 18px; }
 .hero-card h2 { font-size: 22px; font-weight: 600; }
 .hero-card p { font-size: 13px; color: var(--text-2); margin: 4px 0 14px; }
@@ -297,6 +303,9 @@ button { cursor: pointer; }
     .hero-c { background: radial-gradient(ellipse 620px 520px at 50% 440px, #5c5c5c 0, #4a4a4a 28%, #2a2a2a 58%, #111 82%, transparent), var(--bg); }
     .hero-c .hero-mark { top: 112px; width: 420px; }
     .hero-c .hero-figure { width: 680px; top: 286px; -webkit-mask-image: linear-gradient(#000 48%, transparent 73%); mask-image: linear-gradient(#000 48%, transparent 73%); }
+    .hero-d { background: radial-gradient(ellipse 720px 540px at 50% 380px, #5c5c5c 0, #4a4a4a 28%, #2a2a2a 58%, #111 82%, transparent), var(--bg); }
+    .hero-d .hero-mark { top: 120px; max-width: 1032px; }
+    .hero-d .hero-figure { width: 740px; top: 150px; -webkit-mask-image: linear-gradient(#000 58%, transparent 80%); mask-image: linear-gradient(#000 58%, transparent 80%); }
     .hero-card { bottom: 32px; }
     .home-section { padding-top: 56px; }
     .teaser { height: 320px; padding: 28px; font-size: 18px; }
