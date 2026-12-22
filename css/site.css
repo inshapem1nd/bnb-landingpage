@@ -141,7 +141,21 @@ button { cursor: pointer; }
 }
 .hero-mark { position: absolute; left: 50%; top: 88px; width: calc(100% - 28px); max-width: 420px; transform: translateX(-50%); }
 .hero-mark svg { width: 100%; height: auto; }
-.hero-figure { position: absolute; left: 50%; top: 240px; width: 260px; height: 381px; transform: translateX(-50%); object-fit: contain; object-position: bottom; }
+/* A: freigestellte Figur vor der Wortmarke, läuft unten in den Grund aus */
+.hero-figure {
+    position: absolute; left: 50%; top: 226px; width: 360px; max-width: none; height: auto; transform: translateX(-50%);
+    -webkit-mask-image: linear-gradient(#000 58%, transparent 92%); mask-image: linear-gradient(#000 58%, transparent 92%);
+}
+/* B: Foto mit Hintergrund hinter der Wortmarke, alle Ränder weich ausgeblendet */
+.hero-b .hero-mark { z-index: 1; }
+.hero-b .hero-card { z-index: 2; }
+.hero-b .hero-figure {
+    top: 292px; width: 440px;
+    -webkit-mask-image: linear-gradient(to right, transparent 4%, #000 34%, #000 66%, transparent 96%), linear-gradient(transparent, #000 20%, #000 45%, transparent 73%);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to right, transparent 4%, #000 34%, #000 66%, transparent 96%), linear-gradient(transparent, #000 20%, #000 45%, transparent 73%);
+    mask-composite: intersect;
+}
 .hero-card { position: absolute; left: 50%; bottom: 18px; width: calc(100% - 28px); max-width: 420px; transform: translateX(-50%); border-radius: 26px; padding: 18px; }
 .hero-card h2 { font-size: 22px; font-weight: 600; }
 .hero-card p { font-size: 13px; color: var(--text-2); margin: 4px 0 14px; }
@@ -271,9 +285,11 @@ button { cursor: pointer; }
     .section-title { font-size: 36px; }
     .legal .page-title { font-size: 56px; }
 
-    .hero { height: 940px; }
+    .hero { height: 1040px; }
     .hero-mark { max-width: 720px; top: 100px; }
-    .hero-figure { width: 440px; height: 645px; top: 262px; }
+    .hero-figure { width: 600px; top: 400px; -webkit-mask-image: linear-gradient(#000 42%, transparent 70%); mask-image: linear-gradient(#000 42%, transparent 70%); }
+    .hero-b .hero-mark { max-width: 560px; }
+    .hero-b .hero-figure { width: 680px; top: 424px; -webkit-mask-image: linear-gradient(to right, transparent, #000 40%, #000 60%, transparent), linear-gradient(transparent, #000 20%, #000 36%, transparent 59%); mask-image: linear-gradient(to right, transparent, #000 40%, #000 60%, transparent), linear-gradient(transparent, #000 20%, #000 36%, transparent 59%); }
     .hero-card { bottom: 32px; }
     .home-section { padding-top: 56px; }
     .teaser { height: 320px; padding: 28px; font-size: 18px; }
