@@ -187,6 +187,21 @@
     // Alte Links: /?nl=1 und /#drop öffnen das Pop-up
     if (onHome && (/[?&]nl=1\b/.test(location.search) || location.hash === '#drop')) openNl();
 
+    /* ---------- Videos: TikTok und Instagram erst nach dem Antippen laden ---------- */
+    $$('.video').forEach(box => {
+        const play = $('.video-play', box);
+        play.addEventListener('click', () => {
+            const frame = document.createElement('iframe');
+            frame.src = box.dataset.embed;
+            frame.title = play.getAttribute('aria-label');
+            frame.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+            frame.referrerPolicy = 'strict-origin-when-cross-origin';
+            box.classList.add('playing');
+            play.replaceWith(frame);
+            frame.focus();
+        });
+    });
+
     /* ---------- Dezente Einblendungen (nur unterhalb des sichtbaren Bereichs) ---------- */
     if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
         const io = new IntersectionObserver(entries => entries.forEach(en => {

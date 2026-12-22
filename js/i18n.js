@@ -20,8 +20,12 @@ window.I18N = {
         hero_sub: ['Coming soon. Be first.', 'Kommt bald. Sei zuerst dabei.', 'Bientôt disponible. Sois parmi les premiers.', 'Muy pronto. Sé de los primeros.'],
         view_collection: ['View the collection', 'Zur Kollektion', 'Voir la collection', 'Ver la colección'],
         on_social: ['On social', 'Auf Social Media', 'Sur les réseaux', 'En redes'],
-        video1: ['Video 1 on TikTok', 'Video 1 auf TikTok', 'Vidéo 1 sur TikTok', 'Vídeo 1 en TikTok'],
-        video2: ['Video 2 on Instagram', 'Video 2 auf Instagram', 'Vidéo 2 sur Instagram', 'Vídeo 2 en Instagram'],
+        play_tiktok: ['Play video from TikTok', 'Video von TikTok abspielen', 'Lire la vidéo TikTok', 'Reproducir el vídeo de TikTok'],
+        note_tiktok: ['Tap to load the video from TikTok. Data such as your IP address is then sent to TikTok.', 'Beim Antippen lädt das Video von TikTok. Dabei gehen Daten wie deine IP-Adresse an TikTok.', 'En touchant l’image, la vidéo est chargée depuis TikTok. Des données comme ton adresse IP sont alors transmises à TikTok.', 'Al tocar, el vídeo se carga desde TikTok. Se envían datos como tu dirección IP a TikTok.'],
+        open_tiktok: ['Open on TikTok', 'Auf TikTok öffnen', 'Ouvrir sur TikTok', 'Abrir en TikTok'],
+        play_instagram: ['Play video from Instagram', 'Video von Instagram abspielen', 'Lire la vidéo Instagram', 'Reproducir el vídeo de Instagram'],
+        note_instagram: ['Tap to load the video from Instagram. Data such as your IP address is then sent to Instagram.', 'Beim Antippen lädt das Video von Instagram. Dabei gehen Daten wie deine IP-Adresse an Instagram.', 'En touchant l’image, la vidéo est chargée depuis Instagram. Des données comme ton adresse IP sont alors transmises à Instagram.', 'Al tocar, el vídeo se carga desde Instagram. Se envían datos como tu dirección IP a Instagram.'],
+        open_instagram: ['Open on Instagram', 'Auf Instagram öffnen', 'Ouvrir sur Instagram', 'Abrir en Instagram'],
         alt_figure: ['Person wearing the hoodie', 'Person im Hoodie', 'Personne portant le hoodie', 'Persona con la sudadera'],
 
         // Drop 01

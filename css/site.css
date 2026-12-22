@@ -156,9 +156,19 @@ button { cursor: pointer; }
 .hero-card p { font-size: 13px; color: var(--text-2); margin: 4px 0 14px; }
 .home-section { padding-top: 32px; }
 .teaser { display: flex; align-items: flex-end; height: 240px; padding: 20px; border-radius: 26px; font-size: 15px; text-decoration: none; }
-.videos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-.videos a { position: relative; display: block; height: 220px; border-radius: 22px; overflow: hidden; }
-.videos img { width: 100%; height: 100%; object-fit: cover; }
+.videos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 10px; }
+.video { border-radius: 22px; overflow: hidden; padding: 8px; }
+.video-play { position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; padding: 0; border: 0; border-radius: 16px; overflow: hidden; background: none; cursor: pointer; }
+.video-play img { width: 100%; height: 100%; object-fit: cover; }
+.video-play svg { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; transform: translate(-50%, -50%); }
+.video-play:focus-visible { outline-offset: -4px; }
+.video-note { font-size: 11px; line-height: 1.45; color: var(--text-2); padding: 10px 6px 0; }
+.video-note a { color: inherit; }
+.video-link { display: flex; align-items: center; min-height: 44px; padding: 0 6px; font-size: 13px; }
+/* Laufendes Video: volle Breite, damit es am Handy groß genug ist */
+.video.playing { grid-column: 1 / -1; width: 100%; max-width: 380px; margin: 0 auto; }
+.video.playing .video-note { display: none; }
+.video iframe { display: block; width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 16px; background: #000; }
 .socials { display: flex; justify-content: center; gap: 14px; margin-top: 18px; }
 .socials a { display: flex; align-items: center; justify-content: center; width: 54px; height: 54px; border-radius: 27px; color: #fff; }
 .socials svg { width: 22px; height: 22px; }
@@ -231,7 +241,7 @@ button { cursor: pointer; }
 /* ---------- Picks ---------- */
 .pick { padding: 10px 14px 14px; }
 .pick + .pick { margin-top: 14px; }
-.pick .photo { height: 220px; }
+.pick .photo { aspect-ratio: 1; }
 .pick-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 14px; }
 .pick-ad { font-size: 11px; letter-spacing: .2em; color: var(--text-2); text-transform: uppercase; }
 .pick h2 { font-size: 18px; font-weight: 600; }
@@ -302,15 +312,15 @@ button { cursor: pointer; }
     .hero-card { left: calc(50% + var(--fig) * .37); bottom: calc(var(--fig) * .24); width: max(262px, var(--fig) * .5815); transform: none; }
     .home-section { padding-top: 56px; }
     .teaser { height: 320px; padding: 28px; font-size: 18px; }
-    .videos { grid-template-columns: repeat(2, 320px); justify-content: center; gap: 20px; }
-    .videos a { height: 400px; }
+    .videos { grid-template-columns: repeat(2, 350px); justify-content: center; gap: 20px; }
+    .video.playing { grid-column: auto; max-width: none; }
+    .video-note { font-size: 12px; }
 
     .cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
     .cols > .card + .card { margin-top: 0; }
     .cols > .product { align-self: start; }
     .details { margin: 12px 0 0; padding: 0; scroll-padding: 0; }
     .details li { flex-basis: calc((100% - 20px) / 3); }
-    .pick .photo { height: 340px; }
     .decide { display: grid; grid-template-columns: 1fr 340px; align-items: center; column-gap: 24px; margin-top: 20px; padding: 28px; }
     .decide h2 { font-size: 28px; }
     .decide p { margin-bottom: 0; }
