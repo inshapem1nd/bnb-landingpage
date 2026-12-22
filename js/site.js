@@ -38,6 +38,15 @@
     }
     window.SITE = { t: t };
 
+    /* ---------- Vorübergehend: Kollektionsbild vergleichen mit /?kollektion=a oder b ---------- */
+    const pick = new URLSearchParams(location.search).get('kollektion');
+    if (onHome && (pick === 'a' || pick === 'b')) {
+        const teaser = $('.teaser');
+        teaser.classList.add('teaser-photo', 'teaser-' + pick);
+        teaser.insertAdjacentHTML('afterbegin', `<img src="/img/kollektion-${pick}.jpg" alt="" width="1024" height="688">`);
+        teaser.insertAdjacentHTML('beforeend', '<span class="design-note" data-i18n="design_preview"></span>');
+    }
+
     /* ---------- Menü und Pop-up ins Dokument setzen ---------- */
     const links = [['home', '/'], ['drop', '/drop-01.html'], ['blueprint', '/blueprint.html'], ['about', '/about.html'], ['picks', '/picks.html']];
     document.body.insertAdjacentHTML('beforeend', `
