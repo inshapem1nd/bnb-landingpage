@@ -187,6 +187,14 @@
     // Alte Links: /?nl=1 und /#drop öffnen das Pop-up
     if (onHome && (/[?&]nl=1\b/.test(location.search) || location.hash === '#drop')) openNl();
 
+    /* ---------- Blueprint: Wischreihe startet bei jedem Besuch mit dem zweiten Bild ---------- */
+    const shots = $('.shots');
+    if (shots) {
+        const start = () => { shots.scrollLeft = shots.children[1].offsetLeft - shots.children[0].offsetLeft; };
+        start();
+        addEventListener('pageshow', e => { if (e.persisted) start(); }); // auch nach „Zurück“ im Browser
+    }
+
     /* ---------- Zurück-Pfeil: vorherige Seite, bei direktem Einstieg die Startseite (href) ---------- */
     const back = $('.nav-back');
     if (back) back.addEventListener('click', e => {

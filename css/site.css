@@ -235,7 +235,10 @@ button { cursor: pointer; }
 .shots li { flex: 0 0 62%; max-width: 260px; padding: 5px; border-radius: 30px; background: #0c0c10; border: 1px solid rgba(255,255,255,.22); scroll-snap-align: start; }
 .shots img { display: block; width: 100%; height: auto; aspect-ratio: 720 / 1413; object-fit: cover; object-position: bottom; border-radius: 25px; }
 .chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
-.chips li { display: flex; align-items: flex-end; height: 96px; padding: 14px; border-radius: 22px; font-size: 18px; font-weight: 600; }
+.chips li { position: relative; overflow: hidden; display: flex; align-items: flex-end; height: 112px; padding: 14px; border-radius: 22px; font-size: 18px; font-weight: 600; }
+.chips img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.chips li::after { content: ""; position: absolute; inset: 25% 0 0; background: linear-gradient(transparent, rgba(5,5,6,.85)); }
+.chips span { position: relative; z-index: 1; }
 .chips, .plain { list-style: none; padding: 0; }
 .chips { margin-bottom: 0; }
 .buy { margin-top: 14px; }
@@ -336,6 +339,7 @@ button { cursor: pointer; }
     .decide p { margin-bottom: 0; }
     .decide .btn { grid-column: 2; grid-row: 1 / span 2; }
 
+    .chips li { height: 170px; }
     .shots { gap: 16px; margin: 0; padding: 0; }
     .shots li { flex: 1 1 0; max-width: none; }
     .about-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
@@ -362,4 +366,5 @@ button { cursor: pointer; }
 @media (min-width: 1000px) {
     .split { display: grid; grid-template-columns: 1.9fr 1fr; gap: 20px; align-items: start; }
     .split .chips { margin-top: 0; }
+    .chips li { height: 112px; }
 }
