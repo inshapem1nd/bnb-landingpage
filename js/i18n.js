@@ -79,7 +79,7 @@ window.I18N = {
         nl_ok_sub: ['We just sent you a confirmation link. Check your spam folder if you don’t see it.', 'Wir haben dir gerade einen Bestätigungslink geschickt. Schau auch im Spam-Ordner nach.', 'Nous venons de t’envoyer un lien de confirmation. Regarde aussi dans tes spams.', 'Te acabamos de enviar un enlace de confirmación. Revisa también la carpeta de spam.'],
 
         // Bestätigung und 404
-        done_title: ['You’re in.', 'Du bist dabei.', 'Tu es dedans.', 'Ya estás dentro.'],
+        done_title: ['You’re in.', 'Du bist dabei.', 'Tu en fais partie.', 'Ya estás dentro.'],
         done_sub: ['You’re on the Drop 01 list.', 'Du stehst auf der Drop-01-Liste.', 'Tu es sur la liste Drop 01.', 'Estás en la lista Drop 01.'],
         back_home: ['Back to home', 'Zur Startseite', 'Retour à l’accueil', 'Volver al inicio'],
         nf_title: ['Page not found', 'Seite nicht gefunden', 'Page introuvable', 'Página no encontrada'],
