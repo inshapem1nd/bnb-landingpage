@@ -151,13 +151,6 @@ button { cursor: pointer; }
 .hero-mark .mark-line { display: none; }
 /* Freigestellte Figur, von Kopf bis Fuß sichtbar */
 .hero-figure { position: absolute; left: 50%; top: calc(var(--head) - var(--fig) * .175); width: var(--fig); max-width: none; height: auto; transform: translateX(-50%); }
-/* Nur zum Vergleichen am Handy (?handy=einzeilig): eine Zeile auf Nackenhöhe */
-@media (max-width: 799px) {
-    .handy-einzeilig { --head: 100px; }
-    .handy-einzeilig .hero-mark { top: calc(var(--head) + var(--fig) * .149 - min(100vw - 28px, 420px) * .079); }
-    .handy-einzeilig .hero-mark svg:first-child { display: none; }
-    .handy-einzeilig .hero-mark .mark-line { display: block; }
-}
 .hero-card { position: absolute; z-index: 2; left: 50%; bottom: 18px; width: calc(100% - 28px); max-width: 420px; transform: translateX(-50%); border-radius: 26px; padding: 18px; }
 .hero-card h2 { font-size: 22px; font-weight: 600; }
 .hero-card p { font-size: 13px; color: var(--text-2); margin: 4px 0 14px; }
