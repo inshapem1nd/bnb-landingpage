@@ -68,6 +68,9 @@ button { cursor: pointer; }
     transition: filter .2s;
 }
 .btn:hover { filter: brightness(1.07); }
+/* Buttons zur Drop-01-Liste sind weiß, alle anderen Hauptbuttons beige */
+.btn[data-join], #nl-submit { background: #fff; }
+.btn[data-join]:hover, #nl-submit:hover { filter: brightness(.92); }
 .btn-glass {
     display: inline-flex; align-items: center; flex: none;
     min-height: 46px; padding: 0 20px; border-radius: 23px;
