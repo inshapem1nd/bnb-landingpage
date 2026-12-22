@@ -44,6 +44,16 @@
                 <source media="(min-width: 800px)" srcset="/img/hero-figur.webp" width="1360" height="1600">
                 <img src="/img/hero-foto.jpg" data-i18n-alt="alt_figure" alt="Person wearing the hoodie" width="1360" height="2048" class="hero-figure" fetchpriority="high">
             </picture>
+            <!-- Nur zum Vergleichen am Handy, Standard bleibt unverändert: ?handy=1 (Zeile hinter dem Kopf), ?handy=4 (angeschnitten) -->
+            <script>
+                const handy = new URLSearchParams(location.search).get('handy');
+                if (['1', '4'].includes(handy)) {
+                    const figure = document.querySelector('.hero-figure');
+                    document.querySelector('.hero').classList.add('handy-test', 'handy-' + handy);
+                    figure.src = '/img/hero-figur.webp';
+                    figure.height = 1600;
+                }
+            </script>
             <div class="hero-card glass">
                 <h2>Drop 01</h2>
                 <p data-i18n="hero_sub">Coming soon. Be first.</p>
