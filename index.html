@@ -3,676 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Built Not Born Blueprint – Ernährung, Training, Mindset</title>
-    <meta name="description" content="Der Built Not Born Blueprint: dein kompakter Leitfaden für Ernährung, Training und Mindset – mit Kalorienrechner, Makro-Guide und klaren Routinen.">
+    <title>INSHAPE MIND – Built Not Born</title>
+    <meta name="description" content="INSHAPE MIND: sport, nutrition and mindset. Drop 01 is coming soon. Built not born.">
+    <link rel="canonical" href="https://www.inshapemind.de/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Built Not Born Blueprint – Ernährung, Training, Mindset">
-    <meta property="og:description" content="Der Built Not Born Blueprint: dein kompakter Leitfaden für Ernährung, Training und Mindset – mit Kalorienrechner, Makro-Guide und klaren Routinen.">
-    <meta property="og:image" content="images/hero-desktop.webp">
-    <link rel="preload" href="fonts/oswald-700.woff" as="font" type="font/woff" crossorigin>
-    <link rel="preload" href="fonts/dm-sans-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="styles.css">
+    <meta property="og:site_name" content="INSHAPE MIND">
+    <meta property="og:url" content="https://www.inshapemind.de/">
+    <meta property="og:title" content="INSHAPE MIND – Built Not Born">
+    <meta property="og:description" content="INSHAPE MIND: sport, nutrition and mindset. Drop 01 is coming soon. Built not born.">
+    <meta property="og:image" content="https://www.inshapemind.de/img/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#050506">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="preload" href="/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/site.css">
 </head>
-<body>
-    <header class="header">
-        <div class="logo">INSHAPE MIND</div>
-        <div class="lang-flags">
-            <span onclick="changeLanguage('en')" title="English">🇬🇧</span>
-            <span onclick="changeLanguage('de')" title="Deutsch">🇩🇪</span>
-            <span onclick="changeLanguage('es')" title="Español">🇪🇸</span>
-            <span onclick="changeLanguage('fr')" title="Français">🇫🇷</span>
+<body data-page="home">
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap">
+            <div class="nav-pill">
+                <a class="brand" href="/">INSHAPE MIND</a>
+                <span class="nav-actions">
+                    <button type="button" class="nav-lang" id="lang-btn" data-i18n-aria-label="change_lang" aria-label="Change language"><span data-lang-code>EN</span> ▾</button>
+                    <button type="button" class="nav-menu" id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+                </span>
+            </div>
         </div>
     </header>
 
-    <main class="hero">
-        <picture>
-            <source media="(max-width: 768px)" srcset="images/hero-mobile.webp" width="1000" height="545">
-            <img src="images/hero-desktop.webp" class="hero-image" alt="" width="1800" height="754" fetchpriority="high">
-        </picture>
-        <div class="container hero-content">
-            <h1 class="headline" data-i18n="headline">BUILT <span class="not-text">NOT</span> BORN</h1>
-            <a href="https://inshapemind.gumroad.com/l/goovng?wanted=true" target="_blank" rel="noopener noreferrer" class="cta-button" data-i18n="cta">Get the Blueprint</a>
-            <p class="price-info" data-i18n="price_info">One-time payment €12.60 + VAT · 14-day refund</p>
-        </div>
+    <main id="main">
+        <section class="hero">
+            <h1 class="hero-mark"><svg viewBox="0 0 362 240" role="img" aria-label="INSHAPE MIND"><path fill="#fff" d="M0 99V21.8H17.3V99ZM28.2 99V21.8H44.5L57.8 53.6Q58.2 54.6 58.7 55.9Q59.3 57.2 59.8 58.7Q60.3 60.2 60.7 61.6L61.2 61.6Q61.2 59.4 61.2 57.3Q61.2 55.2 61.2 53.6V21.8H77.6V99H61.3L47.8 66.8Q47.1 65 46.4 62.7Q45.7 60.5 45.1 58.2L44.6 58.2Q44.6 60.2 44.6 62.5Q44.6 64.8 44.6 66.8V99ZM110.6 100.3Q105.5 100.3 101 99.3Q96.6 98.3 93.3 95.6Q89.9 93 88 88.3Q86.2 83.6 86.2 76.4Q86.2 76 86.2 75.3Q86.2 74.6 86.2 74.2H102.7Q102.7 74.7 102.7 75.3Q102.7 75.9 102.7 76.4Q102.7 80 103.6 82Q104.4 84.1 106.1 84.9Q107.7 85.7 110 85.7Q111.4 85.7 112.5 85.4Q113.6 85.1 114.4 84.5Q115.3 83.8 115.9 82.9Q116.5 81.9 116.7 80.6Q117 79.3 117 77.7Q117 75.1 115.7 73.4Q114.5 71.6 112.4 70.3Q110.2 69 107.6 67.9Q104.9 66.8 102.1 65.5Q99.2 64.3 96.6 62.6Q93.9 60.9 91.8 58.4Q89.7 55.8 88.4 52.3Q87.2 48.7 87.2 43.7Q87.2 37.4 89 33Q90.9 28.6 94.2 25.8Q97.5 23 101.7 21.7Q105.9 20.4 110.6 20.4Q115.4 20.4 119.5 21.6Q123.6 22.7 126.6 25.3Q129.7 27.8 131.4 31.9Q133.1 36 133.1 42V44.7H116.8V43.2Q116.8 40.6 116.2 38.9Q115.7 37.1 114.4 36.1Q113.1 35.1 110.8 35.1Q108.8 35.1 107.4 35.9Q106 36.6 105.4 38Q104.7 39.5 104.7 41.7Q104.7 44.4 105.9 46.3Q107.2 48.2 109.3 49.5Q111.5 50.8 114.1 51.9Q116.8 53 119.6 54.2Q122.4 55.5 125.1 57.1Q127.7 58.8 129.9 61.3Q132 63.7 133.3 67.2Q134.5 70.7 134.5 75.7Q134.5 84.1 131.6 89.6Q128.7 95.1 123.3 97.7Q117.9 100.3 110.6 100.3ZM142.3 99V21.8H159.6V52.4H174.1V21.8H191.3V99H174.1V67.4H159.6V99ZM196.9 99 214.7 21.8H237.8L255.6 99H237.5L234.6 84.8H217.3L214.6 99ZM219.8 70.4H232.2L228.5 50.4Q228.4 49.5 228.1 47.9Q227.9 46.4 227.6 44.6Q227.3 42.7 227 40.8Q226.7 39 226.4 37.4H225.6Q225.3 39.4 225 41.8Q224.6 44.2 224.2 46.5Q223.9 48.8 223.5 50.4ZM261.2 99V21.8H289.5Q296.9 21.8 301.5 25Q306 28.1 308 33.7Q310.1 39.4 310.1 46.9Q310.1 54.7 307.8 60.6Q305.6 66.5 301 69.8Q296.5 73.2 289.4 73.2H278.4V99ZM278.4 58.8H285.8Q289.5 58.8 291.1 55.6Q292.6 52.5 292.6 47.5Q292.6 43.7 292 41.3Q291.3 38.8 289.7 37.6Q288.2 36.3 285.4 36.3H278.4ZM316.7 99V21.8H361.5V36.7H334V52.4H357.4V67.2H334V84.1H362V99Z"/><path fill="#fff" d="M0 239V121.8H38.9L50.1 174.2Q50.6 176.9 51.5 181.3Q52.3 185.8 53.2 190.4Q54.1 195 54.7 198.7H56.1Q56.6 195.9 57.4 191.6Q58.1 187.4 59 182.9Q59.8 178.3 60.5 174.3L71.5 121.8H109.6V239H83.3V188.1Q83.3 181.6 83.5 175.5Q83.7 169.4 83.9 164.5Q84.2 159.7 84.2 157.3H82.8Q82.5 159.4 81.8 162.8Q81.1 166.2 80.3 169.7Q79.6 173.3 78.9 176L65.2 239H43.6L29.9 176Q29.4 173.7 28.6 170.4Q27.9 167 27.2 163.5Q26.6 159.9 26 157.3H24.7Q25 161 25.1 166.3Q25.3 171.6 25.4 177.3Q25.5 183 25.5 188.1V239ZM128.6 239V121.8H156.1V239ZM175 239V121.8H200.5L226.2 171.5Q227 173 228 175.1Q229.1 177.3 230.2 179.6Q231.2 181.9 231.9 183.9L232.7 183.9Q232.7 180.5 232.7 177.2Q232.7 173.9 232.7 171.5V121.8H258.6V239H233.1L206.5 188Q205.2 185.3 203.9 182Q202.6 178.7 201.6 175.6L200.8 175.7Q200.9 178.6 200.9 182Q200.9 185.3 200.9 188V239ZM277.5 239V121.8H317.6Q333.3 121.8 343.1 128Q352.8 134.2 357.4 147Q362 159.9 362 180.1Q362 200.2 357.3 213.2Q352.6 226.3 342.8 232.7Q333 239 317.2 239ZM305 216.1H315.8Q320.6 216.1 324.1 214.5Q327.6 213 329.7 209.6Q331.9 206.3 333 200.9Q334 195.5 334 187.9V174.4Q334 166.7 333 161.1Q331.9 155.5 329.8 151.9Q327.6 148.3 324.1 146.5Q320.6 144.7 315.8 144.7H305Z"/></svg></h1>
+            <img src="/img/hero-figur.png" data-i18n-alt="alt_figure" alt="Person wearing the hoodie" width="1200" height="1760" class="hero-figure" fetchpriority="high">
+            <div class="hero-card glass">
+                <h2>Drop 01</h2>
+                <p data-i18n="hero_sub">Coming soon. Be first.</p>
+                <button type="button" class="btn" data-join data-i18n="join">Join the Drop 01 List</button>
+            </div>
+        </section>
+
+        <section class="home-section wrap" data-reveal>
+            <h2 class="section-title">Drop 01</h2>
+            <a class="teaser glass" href="/drop-01.html"><span><span data-i18n="view_collection">View the collection</span> <span aria-hidden="true">→</span></span></a>
+        </section>
+
+        <section class="home-section wrap" data-reveal>
+            <h2 class="section-title" data-i18n="on_social">On social</h2>
+            <!-- Video-Kacheln: href auf das jeweilige Video setzen, Vorschaubild unter img/ austauschen -->
+            <div class="videos">
+                <a class="glass" href="https://www.tiktok.com/@inshapemind" target="_blank" rel="noopener noreferrer"><img src="/img/video-1.jpg" data-i18n-alt="video1" alt="Video 1 on TikTok" width="1080" height="1350" loading="lazy"></a>
+                <a class="glass" href="https://instagram.com/inshapemind" target="_blank" rel="noopener noreferrer"><img src="/img/video-2.jpg" data-i18n-alt="video2" alt="Video 2 on Instagram" width="1080" height="1350" loading="lazy"></a>
+            </div>
+            <div class="socials">
+                <a class="glass" href="https://www.tiktok.com/@inshapemind" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z"/></svg></a>
+                <a class="glass" href="https://instagram.com/inshapemind" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.2-4.35-2.63-6.78-6.98-6.98C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
+                <a class="glass" href="https://youtube.com/@INSHAPEMIND" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+            </div>
+        </section>
     </main>
 
-    <section class="features-section">
-        <div class="container">
-            <p class="subtitle features-intro" data-i18n="subtitle">Your guide to nutrition, training and an unbreakable mindset.</p>
-            <div class="features">
-                <details class="feature-accordion color-nutrition">
-                    <summary>
-                        <div class="feat-image-wrapper">
-                            <img src="images/nutrition.jpg" alt="Nutrition" class="feat-image">
-                        </div>
-                        <div class="feat-title-row">
-                            <h3 data-i18n="feat1_title">Nutrition</h3>
-                            <span class="icon">+</span>
-                        </div>
-                    </summary>
-                    <div class="accordion-content">
-                        <p data-i18n="feat1_desc">Clear strategies and plans to optimally fuel your body.</p>
-                        <ul class="feat-list">
-                            <li data-i18n="feat1_list1">Calorie & Macro Guide</li>
-                            <li data-i18n="feat1_list2">Food Lists & Shopping Tips</li>
-                            <li data-i18n="feat1_list3">Supplement Recommendations</li>
-                        </ul>
-                    </div>
-                </details>
-                
-                <details class="feature-accordion color-training">
-                    <summary>
-                        <div class="feat-image-wrapper">
-                            <img src="images/sport.jpg" alt="Training" class="feat-image">
-                        </div>
-                        <div class="feat-title-row">
-                            <h3 data-i18n="feat2_title">Training</h3>
-                            <span class="icon">+</span>
-                        </div>
-                    </summary>
-                    <div class="accordion-content">
-                        <p data-i18n="feat2_desc">Efficient and proven methods for steady progress in your training.</p>
-                        <ul class="feat-list">
-                            <li data-i18n="feat2_list1">System > Motivation</li>
-                            <li data-i18n="feat2_list2">Daily Activity (NEAT) & Recovery</li>
-                            <li data-i18n="feat2_list3">Progression & Volume Management</li>
-                        </ul>
-                    </div>
-                </details>
-                
-                <details class="feature-accordion color-mindset">
-                    <summary>
-                        <div class="feat-image-wrapper">
-                            <img src="images/mindset.jpg" alt="Mindset" class="feat-image">
-                        </div>
-                        <div class="feat-title-row">
-                            <h3 data-i18n="feat3_title">Mindset</h3>
-                            <span class="icon">+</span>
-                        </div>
-                    </summary>
-                    <div class="accordion-content">
-                        <p data-i18n="feat3_desc">Develop the mental toughness to consistently pursue your goals.</p>
-                        <ul class="feat-list">
-                            <li data-i18n="feat3_list1">Goal Setting & Routine Building</li>
-                            <li data-i18n="feat3_list2">Motivation vs. Discipline</li>
-                            <li data-i18n="feat3_list3">Dealing with Setbacks</li>
-                        </ul>
-                    </div>
-                </details>
-            </div>
-        </div>
-    </section>
-
-    <!-- Social Links Section -->
-    <section class="social-section">
-        <div class="container">
-            <h2 class="social-title" data-i18n="social_title">Follow INSHAPE MIND</h2>
-            <div class="social-links">
-                <a href="https://www.tiktok.com/@inshapemind" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z"/></svg></a>
-                <a href="https://www.instagram.com/inshapemind/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.2-4.35-2.63-6.78-6.98-6.98C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
-                <a href="https://www.youtube.com/@INSHAPEMIND" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Recommendations Section -->
-    <section class="recommendations">
-        <div class="container">
-            <h2 class="section-title" data-i18n="rec_title">Recommendations · Ad</h2>
-            <p class="affiliate-disclaimer" data-i18n="rec_disclaimer">Advertising: This page contains affiliate links (*). As an Amazon Associate I earn from qualifying purchases.</p>
-
-            <div class="rec-cards">
-                <div class="rec-card">
-                    <h3 data-i18n="rec_creatine_title">ESN Ultrapure Creatine Monohydrate</h3>
-                    <p data-i18n="rec_creatine_desc">100% pure creatine monohydrate, no additives, ultra-finely ground. One of the most widely studied supplements.</p>
-                    <a href="https://link.amazon/B015CGqXI" target="_blank" rel="sponsored noopener noreferrer" class="rec-btn" data-i18n="rec_button">View on Amazon*</a>
-                </div>
-
-                <div class="rec-card">
-                    <h3 data-i18n="rec_shaker_title">BlenderBottle Strada</h3>
-                    <p data-i18n="rec_shaker_desc">Vacuum-insulated 710 ml thermal bottle with mixing system. Stainless steel, leak-proof, matte black. Shaker and bottle in one.</p>
-                    <a href="https://link.amazon/B059ojjmq" target="_blank" rel="sponsored noopener noreferrer" class="rec-btn" data-i18n="rec_button">View on Amazon*</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Newsletter Pop-up (Drop 01) -->
-    <div id="nl-backdrop" class="nl-backdrop" hidden></div>
-    <div id="nl-modal" class="nl-modal" role="dialog" aria-modal="true" aria-labelledby="nl-title" hidden>
-        <button type="button" class="nl-close" id="nl-close" data-i18n-aria="nl_close" aria-label="Close">&times;</button>
-        <p class="nl-eyebrow" data-i18n="nl_eyebrow">CLOTHING DROP</p>
-        <h2 class="nl-title" id="nl-title" data-i18n="nl_title">DROP 01.<br>FIRST COME, FIRST SERVED.</h2>
-        <p class="nl-sub" data-i18n="nl_sub">Limited pieces. The list gets access first.</p>
-        <form id="nl-form" class="nl-form" novalidate>
-            <label class="nl-sr" for="nl-email" data-i18n="nl_placeholder">Your email</label>
-            <input type="email" id="nl-email" name="email" class="nl-input" autocomplete="email" inputmode="email" required data-i18n-ph="nl_placeholder" placeholder="Your email">
-            <input type="text" name="website" id="nl-hp" class="nl-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <button type="submit" class="nl-button" id="nl-submit" data-i18n="nl_button">JOIN THE LIST</button>
-            <p class="nl-consent"><span data-i18n="nl_consent">By signing up you agree to receive emails from INSHAPE MIND. Unsubscribe anytime. We'll send a confirmation email first.</span> <a href="#datenschutz" id="nl-privacy" data-i18n="nl_privacy">Privacy Policy</a></p>
-            <p class="nl-msg nl-error" id="nl-error" role="alert" hidden></p>
-        </form>
-        <div class="nl-success" id="nl-success" role="status" hidden>
-            <p class="nl-success-title" data-i18n="nl_success">Almost there – confirm your email.</p>
-            <p class="nl-success-sub" data-i18n="nl_success_sub">We just sent you a confirmation link. Check your spam folder if you don't see it.</p>
-        </div>
-    </div>
-
-    <!-- Impressum & Datenschutz Section (Initially Hidden) -->
-    <section id="legal-section" class="legal-section" style="display: none;">
-        <div class="container" style="text-align: left; padding: 2rem 5%;">
-            <h2 id="legal-title" style="margin-bottom: 1rem;"></h2>
-            <div id="legal-content-box" style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5;"></div>
-            <button onclick="document.getElementById('legal-section').style.display='none'" style="margin-top: 2rem; padding: 0.5rem 1rem; background: var(--accent); color: #fff; border: none; border-radius: 5px; cursor: pointer;">Schließen</button>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <p data-i18n="footer">&copy; 2026 INSHAPE MIND. All rights reserved.</p>
-        <div class="legal-links">
-            <a href="#drop" id="nl-open" data-i18n="nl_footer">Drop 01 List</a> |
-            <a href="#impressum" onclick="showLegal('impressum')" data-i18n="impressum_link">Impressum</a> | 
-            <a href="#datenschutz" onclick="showLegal('datenschutz')" data-i18n="datenschutz_link">Datenschutz</a>
-        </div>
+    <footer class="site-footer wrap">
+        <nav>
+            <a href="/impressum.html" data-i18n="imprint">Imprint</a>
+            <a href="/datenschutz.html" data-i18n="privacy">Privacy</a>
+        </nav>
     </footer>
 
-    <script>
-        const legalTranslations = {
-            de: {
-                impressum: `
-            <strong>Angaben gemäß § 5 DDG</strong><br><br>
-            Tyrone Kreim<br>
-            Oidtmannhof 4<br>
-            41812 Erkelenz<br>
-            Deutschland<br><br>
-            <strong>Kontakt</strong><br>
-            E-Mail: inshapemind@outlook.com<br><br>
-            <strong>Umsatzsteuer</strong><br>
-            Gemäß § 19 Abs. 1 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung).<br><br>
-            "Inshape Mind" und "Built Not Born" sind Projektbezeichnungen von Tyrone Kreim.<br><br>
-            <strong>Verbraucherstreitbeilegung</strong><br>
-            Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
-                `,
-                datenschutz: `
-            <strong>1. Verantwortlicher</strong><br>
-            Tyrone Kreim, Oidtmannhof 4, 41812 Erkelenz, inshapemind@outlook.com<br><br>
-            
-            <strong>2. Welche Daten werden erhoben</strong><br>
-            Diese Website selbst erhebt, speichert oder übermittelt keine personenbezogenen Daten – mit Ausnahme der freiwilligen Newsletter-Anmeldung (siehe Punkt 8). Beim Aufruf der Seite verarbeitet nur der Hosting-Anbieter die technisch notwendigen Verbindungsdaten (siehe Punkt 5).<br><br>
-            
-            <strong>3. Zahlungsabwicklung</strong><br>
-            Der Kauf erfolgt über den externen Anbieter Gumroad. Bei einem Kauf werden deine Daten (z.B. Name, E-Mail-Adresse, Zahlungsdaten) direkt von Gumroad verarbeitet. Es gelten dessen Datenschutzbestimmungen: gumroad.com/privacy<br><br>
-            
-            <strong>4. Cookies und Tracking</strong><br>
-            Diese Seite setzt selbst keine Cookies und verwendet keine Analyse- oder Tracking-Tools. Schriftarten werden lokal ausgeliefert. Beim Klick auf den Kaufbutton wirst du zu Gumroad weitergeleitet; dort gelten dessen Datenschutzbestimmungen.<br><br>
-            
-            <strong>5. Hosting</strong><br>
-            Diese Anwendung wird über Vercel Inc. gehostet. Beim Aufruf der Seite werden technisch notwendige Verbindungsdaten (z.B. IP-Adresse) durch den Hosting-Anbieter verarbeitet. Mehr dazu: vercel.com/legal/privacy-policy<br><br>
-            
-            <strong>6. Affiliate-Links & Amazon Partnerprogramm</strong><br>
-            Diese Website nimmt am Amazon EU-Partnerprogramm teil. Auf unseren Seiten sind Affiliate-Links zu Amazon eingebunden. Wenn du auf einen solchen Link klickst und auf Amazon einkaufst, erhalten wir eine Werbekostenerstattung (Provision). Dabei erfährt Amazon, dass du über unsere Seite gekommen bist, und setzt unter Umständen Cookies ein, um die Herkunft der Bestellung nachvollziehen zu können. Weitere Informationen zur Datennutzung durch Amazon findest du in der Datenschutzerklärung von Amazon: amazon.de/privacy Die Links sind mit * gekennzeichnet und als Werbung markiert.<br><br>
-
-            <strong>7. Deine Rechte</strong><br>
-            Du hast jederzeit das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten sowie ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde. Wende dich dafür an: inshapemind@outlook.com<br><br>
-            
-            <strong>8. Newsletter (Drop 01)</strong><br>
-            Wenn du dich für die Liste einträgst, verarbeite ich deine E-Mail-Adresse, um dich über Drops und Neuigkeiten von INSHAPE MIND zu informieren. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Die Anmeldung erfolgt im Double-Opt-In-Verfahren: Du erhältst zuerst eine Bestätigungs-E-Mail und wirst erst nach Klick auf den Bestätigungslink in den Verteiler aufgenommen. Zum Nachweis speichern wir Zeitpunkt der Anmeldung und Bestätigung sowie die dabei genutzte IP-Adresse. Die Adresse wird nur für den Newsletter verwendet und bis zu deinem Widerruf gespeichert. Du kannst die Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, z. B. über den Abmeldelink in jeder E-Mail oder per Nachricht an inshapemind@outlook.com. Der Versand erfolgt über Brevo (Sendinblue GmbH, Köpenicker Straße 126, 10179 Berlin, bzw. Brevo, Paris, Frankreich), mit dem ein Auftragsverarbeitungsvertrag besteht. Deine Eingabe wird dafür über eine serverseitige Funktion bei Vercel an Brevo weitergeleitet. Mehr dazu: brevo.com/legal/privacypolicy. Damit das Anmelde-Fenster nach einem Schließen nicht sofort wieder erscheint, wird in deinem Browser ein kleiner Eintrag (localStorage) gespeichert; er enthält keine persönlichen Daten.<br><br>
-
-            <strong>9. Änderungen</strong><br>
-            Diese Datenschutzerklärung kann bei Weiterentwicklung der Anwendung (z.B. Hinzufügen von Tracking) angepasst werden.
-                `
-            },
-            en: {
-                impressum: `
-            <strong>Information pursuant to § 5 DDG</strong><br><br>
-            Tyrone Kreim<br>
-            Oidtmannhof 4<br>
-            41812 Erkelenz<br>
-            Germany<br><br>
-            <strong>Contact</strong><br>
-            Email: inshapemind@outlook.com<br><br>
-            <strong>VAT</strong><br>
-            According to § 19 Abs. 1 UStG, no value added tax is charged (small business regulation).<br><br>
-            "Inshape Mind" and "Built Not Born" are project names by Tyrone Kreim.<br><br>
-            <strong>Consumer Dispute Resolution</strong><br>
-            I am not willing and not obliged to participate in dispute resolution proceedings before a consumer arbitration board.
-                `,
-                datenschutz: `
-            <strong>1. Data Controller</strong><br>
-            Tyrone Kreim, Oidtmannhof 4, 41812 Erkelenz, Germany, inshapemind@outlook.com<br><br>
-            <strong>2. Which data is collected</strong><br>
-            This website itself does not collect, store, or transmit any personal data – except for the voluntary newsletter sign-up (see section 8). When you visit the site, only the hosting provider processes the technically necessary connection data (see section 5).<br><br>
-            <strong>3. Payment Processing</strong><br>
-            Purchases are processed via the external provider Gumroad. When making a purchase, your data (e.g., name, email address, payment details) is processed directly by Gumroad. Its privacy policy applies: gumroad.com/privacy<br><br>
-            <strong>4. Cookies and Tracking</strong><br>
-            This site does not set any cookies itself and does not use any analytics or tracking tools. Fonts are served locally. When you click the purchase button, you are redirected to Gumroad, where its privacy policy applies.<br><br>
-            <strong>5. Hosting</strong><br>
-            This application is hosted via Vercel Inc. When visiting the site, technically necessary connection data (e.g., IP address) is processed by the hosting provider. More info: vercel.com/legal/privacy-policy<br><br>
-            <strong>6. Affiliate Links & Amazon Associates Program</strong><br>
-            This website participates in the Amazon EU Associates Program. Affiliate links to Amazon are integrated on our pages. If you click on such a link and make a purchase on Amazon, we receive an advertising fee (commission). Amazon thereby learns that you came from our site and may set cookies to track the origin of the order. Further information on data usage by Amazon can be found in Amazon's privacy policy: amazon.de/privacy The links are marked with * and labelled as advertising.<br><br>
-            <strong>7. Your Rights</strong><br>
-            You have the right to access, rectification, erasure, and restriction of processing of your data at any time, as well as the right to lodge a complaint with a data protection supervisory authority. Contact: inshapemind@outlook.com<br><br>
-            <strong>8. Newsletter (Drop 01)</strong><br>
-            If you sign up for the list, I process your email address to inform you about drops and news from INSHAPE MIND. The legal basis is your consent (Art. 6(1)(a) GDPR). Sign-up uses double opt-in: you first receive a confirmation email and are only added to the list after clicking the confirmation link. As proof, we store the time of sign-up and confirmation and the IP address used. Your address is used only for the newsletter and stored until you withdraw consent. You can withdraw consent at any time with effect for the future, e.g. via the unsubscribe link in every email or by writing to inshapemind@outlook.com. Emails are sent via Brevo (Sendinblue GmbH, Köpenicker Straße 126, 10179 Berlin, Germany / Brevo, Paris, France), with whom a data processing agreement is in place. Your input is forwarded to Brevo through a server-side function hosted at Vercel. More: brevo.com/legal/privacypolicy. So the sign-up window does not reappear immediately after you close it, a small entry (localStorage) is stored in your browser; it contains no personal data.<br><br>
-
-            <strong>9. Changes</strong><br>
-            This privacy policy may be adapted as the application evolves.
-                `
-            },
-            es: {
-                impressum: `
-            <strong>Información según el § 5 de la DDG</strong><br><br>
-            Tyrone Kreim<br>
-            Oidtmannhof 4<br>
-            41812 Erkelenz<br>
-            Alemania<br><br>
-            <strong>Contacto</strong><br>
-            Correo electrónico: inshapemind@outlook.com<br><br>
-            <strong>IVA</strong><br>
-            Según el § 19 Abs. 1 UStG (ley alemana del IVA), no se cobra impuesto sobre el valor añadido.<br><br>
-            "Inshape Mind" y "Built Not Born" son nombres de proyectos de Tyrone Kreim.<br><br>
-            <strong>Resolución de litigios de consumo</strong><br>
-            No estoy dispuesto ni obligado a participar en procedimientos de resolución ante una junta arbitral de consumo.
-                `,
-                datenschutz: `
-            <strong>1. Responsable</strong><br>
-            Tyrone Kreim, Oidtmannhof 4, 41812 Erkelenz, Alemania, inshapemind@outlook.com<br><br>
-            <strong>2. Qué datos se recopilan</strong><br>
-            Este sitio web no recopila, almacena ni transmite datos personales por sí mismo, salvo el registro voluntario al boletín (véase el punto 8). Al visitar el sitio, solo el proveedor de alojamiento procesa los datos de conexión técnicamente necesarios (véase el punto 5).<br><br>
-            <strong>3. Procesamiento de Pagos</strong><br>
-            Las compras se procesan a través del proveedor externo Gumroad. Se aplica su política de privacidad: gumroad.com/privacy<br><br>
-            <strong>4. Cookies y Seguimiento</strong><br>
-            Esta página no establece cookies propias ni utiliza herramientas de análisis o seguimiento. Las fuentes se cargan de forma local. Al hacer clic en el botón de compra, se te redirige a Gumroad, donde se aplica su política de privacidad.<br><br>
-            <strong>5. Alojamiento web (Hosting)</strong><br>
-            Esta aplicación está alojada a través de Vercel Inc. Al visitar la página, el proveedor de alojamiento procesa datos de conexión técnicamente necesarios. Más info: vercel.com/legal/privacy-policy<br><br>
-            <strong>6. Enlaces de Afiliados y Amazon</strong><br>
-            Este sitio web participa en el Programa de Afiliados de Amazon EU. Si haces clic en dicho enlace y realizas una compra en Amazon, recibimos una comisión. Amazon sabe que llegaste desde nuestra página y puede utilizar cookies para rastrear el pedido. Más información: amazon.es/privacy Los enlaces están marcados con * e identificados como publicidad.<br><br>
-            <strong>7. Tus Derechos</strong><br>
-            Tienes derecho al acceso, rectificación, supresión y limitación del tratamiento de tus datos en cualquier momento. Contacto: inshapemind@outlook.com<br><br>
-            <strong>8. Boletín (Drop 01)</strong><br>
-            Si te apuntas a la lista, trato tu dirección de correo electrónico para informarte sobre drops y novedades de INSHAPE MIND. La base jurídica es tu consentimiento (art. 6.1.a RGPD). El registro se hace mediante doble opt-in: primero recibes un email de confirmación y solo entras en la lista tras hacer clic en el enlace. Como prueba guardamos la hora del registro y de la confirmación y la dirección IP utilizada. Tu dirección se usa solo para el boletín y se conserva hasta que retires tu consentimiento. Puedes retirarlo en cualquier momento con efecto futuro, por ejemplo con el enlace de baja de cada email o escribiendo a inshapemind@outlook.com. El envío se realiza a través de Brevo (Sendinblue GmbH, Köpenicker Straße 126, 10179 Berlín, Alemania / Brevo, París, Francia), con quien existe un contrato de encargado del tratamiento. Tus datos se transmiten a Brevo mediante una función de servidor alojada en Vercel. Más información: brevo.com/legal/privacypolicy. Para que la ventana de registro no vuelva a aparecer enseguida tras cerrarla, se guarda una pequeña entrada (localStorage) en tu navegador; no contiene datos personales.<br><br>
-
-            <strong>9. Cambios</strong><br>
-            Esta política de privacidad puede ser adaptada a medida que la aplicación evolucione.
-                `
-            },
-            fr: {
-                impressum: `
-            <strong>Informations conformément au § 5 DDG</strong><br><br>
-            Tyrone Kreim<br>
-            Oidtmannhof 4<br>
-            41812 Erkelenz<br>
-            Allemagne<br><br>
-            <strong>Contact</strong><br>
-            E-Mail : inshapemind@outlook.com<br><br>
-            <strong>TVA</strong><br>
-            Conformément au § 19 Abs. 1 UStG, aucune taxe sur la valeur ajoutée n'est facturée.<br><br>
-            "Inshape Mind" et "Built Not Born" sont des noms de projets de Tyrone Kreim.<br><br>
-            <strong>Règlement des litiges</strong><br>
-            Je ne suis ni disposé ni obligé de participer à des procédures de règlement des litiges devant un conseil d'arbitrage de la consommation.
-                `,
-                datenschutz: `
-            <strong>1. Responsable</strong><br>
-            Tyrone Kreim, Oidtmannhof 4, 41812 Erkelenz, Allemagne, inshapemind@outlook.com<br><br>
-            <strong>2. Quelles données sont collectées</strong><br>
-            Ce site ne collecte, ne stocke ni ne transmet lui-même aucune donnée personnelle, hormis l'inscription volontaire à la newsletter (voir point 8). Lors de la visite du site, seul l'hébergeur traite les données de connexion techniquement nécessaires (voir point 5).<br><br>
-            <strong>3. Traitement des paiements</strong><br>
-            Les achats sont traités via le fournisseur externe Gumroad. Sa politique de confidentialité s'applique : gumroad.com/privacy<br><br>
-            <strong>4. Cookies et Suivi</strong><br>
-            Ce site ne dépose lui-même aucun cookie et n'utilise aucun outil d'analyse ou de suivi. Les polices sont servies localement. En cliquant sur le bouton d'achat, tu es redirigé vers Gumroad, où s'applique sa politique de confidentialité.<br><br>
-            <strong>5. Hébergement</strong><br>
-            Cette application est hébergée via Vercel Inc. Lors de la visite du site, les données de connexion techniquement nécessaires sont traitées par le fournisseur d'hébergement. En savoir plus : vercel.com/legal/privacy-policy<br><br>
-            <strong>6. Liens d'affiliation et Amazon</strong><br>
-            Ce site participe au Programme Partenaires d'Amazon EU. Si vous cliquez sur un tel lien et effectuez un achat sur Amazon, nous recevons une commission. Amazon apprend ainsi que vous venez de notre site et peut utiliser des cookies pour retracer la commande. Informations : amazon.fr/privacy Les liens sont signalés par * et identifiés comme publicité.<br><br>
-            <strong>7. Vos Droits</strong><br>
-            Vous avez le droit à tout moment d'accéder, de rectifier, de supprimer et de limiter le traitement de vos données. Contact : inshapemind@outlook.com<br><br>
-            <strong>8. Newsletter (Drop 01)</strong><br>
-            Si tu t'inscris à la liste, je traite ton adresse e-mail pour t'informer des drops et des nouveautés d'INSHAPE MIND. La base juridique est ton consentement (art. 6, par. 1, point a RGPD). L'inscription se fait par double opt-in : tu reçois d'abord un e-mail de confirmation et n'es ajouté à la liste qu'après avoir cliqué sur le lien. Comme preuve, nous enregistrons la date de l'inscription et de la confirmation ainsi que l'adresse IP utilisée. Ton adresse n'est utilisée que pour la newsletter et conservée jusqu'à retrait de ton consentement. Tu peux le retirer à tout moment avec effet pour l'avenir, par exemple via le lien de désinscription présent dans chaque e-mail ou en écrivant à inshapemind@outlook.com. L'envoi est assuré par Brevo (Sendinblue GmbH, Köpenicker Straße 126, 10179 Berlin, Allemagne / Brevo, Paris, France), avec qui un contrat de sous-traitance est en place. Ta saisie est transmise à Brevo via une fonction côté serveur hébergée chez Vercel. En savoir plus : brevo.com/legal/privacypolicy. Pour que la fenêtre d'inscription ne réapparaisse pas aussitôt après fermeture, une petite entrée (localStorage) est enregistrée dans ton navigateur ; elle ne contient aucune donnée personnelle.<br><br>
-
-            <strong>9. Modifications</strong><br>
-            Cette politique de confidentialité peut être adaptée au fur et à mesure que l'application évolue.
-                `
-            }
-        };
-
-        const translations = {
-            en: {
-                headline: "BUILT <span class='not-text'>NOT</span> BORN",
-                app_coming: "Inshape App coming soon!",
-                subtitle: "Your guide to nutrition, training and an unbreakable mindset.",
-                cta: "Get the Blueprint",
-                price_info: "One-time payment €12.60 + VAT · 14-day refund",
-                feat1_title: "Nutrition",
-                feat1_desc: "Clear strategies and plans to optimally fuel your body.",
-                feat1_list1: "Calorie & Macro Guide",
-                feat1_list2: "Food Lists & Shopping Tips",
-                feat1_list3: "Supplement Recommendations",
-                feat2_title: "Training",
-                feat2_desc: "Efficient and proven methods for steady progress in your training.",
-                feat2_list1: "System > Motivation",
-                feat2_list2: "Daily Activity (NEAT) & Recovery",
-                feat2_list3: "Progression & Volume Management",
-                feat3_title: "Mindset",
-                feat3_desc: "Develop the mental toughness to consistently pursue your goals.",
-                feat3_list1: "Consistency beats intensity",
-                feat3_list2: "Motivation vs. Discipline",
-                feat3_list3: "Mental strength in everyday life",
-                footer: "&copy; 2026 INSHAPE MIND. All rights reserved.",
-                impressum_link: "Legal Notice",
-                datenschutz_link: "Privacy Policy",
-                rec_title: "Recommendations · Ad",
-                rec_creatine_title: "ESN Ultrapure Creatine Monohydrate",
-                rec_creatine_desc: "100% pure creatine monohydrate, no additives, ultra-finely ground. One of the most widely studied supplements.",
-                rec_shaker_title: "BlenderBottle Strada",
-                rec_shaker_desc: "Vacuum-insulated 710 ml thermal bottle with mixing system. Stainless steel, leak-proof, matte black. Shaker and bottle in one.",
-                rec_button: "View on Amazon*",
-                rec_disclaimer: "Advertising: This page contains affiliate links (*). As an Amazon Associate I earn from qualifying purchases.",
-                social_title: "Follow INSHAPE MIND",
-                nl_eyebrow: "CLOTHING DROP",
-                nl_title: "DROP 01.<br>FIRST COME, FIRST SERVED.",
-                nl_sub: "Limited pieces. The list gets access first.",
-                nl_button: "JOIN THE LIST",
-                nl_placeholder: "Your email",
-                nl_consent: "By signing up you agree to receive emails from INSHAPE MIND. Unsubscribe anytime. We'll send a confirmation email first.",
-                nl_privacy: "Privacy Policy",
-                nl_success: "Almost there – confirm your email.",
-                nl_success_sub: "We just sent you a confirmation link. Check your spam folder if you don't see it.",
-                nl_err_invalid: "Please enter a valid email address.",
-                nl_err_generic: "That didn't work. Please try again in a moment.",
-                nl_close: "Close",
-                nl_footer: "Drop 01 List",
-            },
-            de: {
-                headline: "BUILT <span class='not-text'>NOT</span> BORN",
-                app_coming: "Inshape App kommt bald!",
-                subtitle: "Dein Leitfaden für Ernährung, Training und ein unzerstörbares Mindset.",
-                cta: "Blueprint holen",
-                price_info: "Einmalig 15,00 € inkl. MwSt. · 14 Tage Rückerstattung",
-                feat1_title: "Ernährung",
-                feat1_desc: "Klare Strategien und Pläne, um deinen Körper optimal zu versorgen.",
-                feat1_list1: "Kalorien- & Makro-Guide",
-                feat1_list2: "Lebensmittellisten & Einkaufs-Tipps",
-                feat1_list3: "Supplement-Empfehlungen",
-                feat2_title: "Training",
-                feat2_desc: "Effiziente und erprobte Methoden für stetigen Fortschritt im Training.",
-                feat2_list1: "System > Motivation",
-                feat2_list2: "Alltagsbewegung (NEAT) & Regeneration",
-                feat2_list3: "Progression & Volumen-Management",
-                feat3_title: "Mindset",
-                feat3_desc: "Entwickle die mentale Härte, um deine Ziele konsequent zu verfolgen.",
-                feat3_list1: "Konsistenz schlägt Intensität",
-                feat3_list2: "Motivation vs. Disziplin",
-                feat3_list3: "Mentale Stärke im Alltag",
-                footer: "&copy; 2026 INSHAPE MIND. Alle Rechte vorbehalten.",
-                impressum_link: "Impressum",
-                datenschutz_link: "Datenschutz",
-                rec_title: "Empfehlungen · Anzeige",
-                rec_creatine_title: "ESN Ultrapure Creatine Monohydrate",
-                rec_creatine_desc: "100 % reines Kreatin-Monohydrat ohne Zusätze, ultrafein vermahlen. Eines der am besten untersuchten Supplements.",
-                rec_shaker_title: "BlenderBottle Strada",
-                rec_shaker_desc: "Vakuumisolierte 710-ml-Thermoflasche mit Mixsystem. Edelstahl, auslaufsicher, Matte Black. Shaker und Trinkflasche in einem.",
-                rec_button: "Bei Amazon ansehen*",
-                rec_disclaimer: "Werbung: Diese Seite enthält Affiliate-Links (*). Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.",
-                social_title: "Folge INSHAPE MIND",
-                nl_eyebrow: "KLAMOTTEN-DROP",
-                nl_title: "DROP 01.<br>WER ZUERST KOMMT.",
-                nl_sub: "Begrenzte Stückzahl. Die Liste bekommt zuerst Zugang.",
-                nl_button: "AUF DIE LISTE",
-                nl_placeholder: "Deine E-Mail",
-                nl_consent: "Mit der Anmeldung willst du E-Mails von INSHAPE MIND erhalten. Abmeldung jederzeit möglich. Du bekommst zuerst eine Bestätigungs-Mail.",
-                nl_privacy: "Datenschutz",
-                nl_success: "Fast geschafft – bestätige deine E-Mail.",
-                nl_success_sub: "Wir haben dir gerade einen Bestätigungslink geschickt. Schau auch im Spam-Ordner nach.",
-                nl_err_invalid: "Bitte gib eine gültige E-Mail-Adresse ein.",
-                nl_err_generic: "Das hat nicht geklappt. Bitte versuch es gleich nochmal.",
-                nl_close: "Schließen",
-                nl_footer: "Drop-01-Liste",
-            },
-            es: {
-                headline: "BUILT <span class='not-text'>NOT</span> BORN",
-                app_coming: "¡Aplicación Inshape próximamente!",
-                subtitle: "Tu guía de nutrición, entrenamiento y una mentalidad indestructible.",
-                cta: "Consigue el Blueprint",
-                price_info: "Pago único 12,60 € + IVA · reembolso en 14 días",
-                feat1_title: "Nutrición",
-                feat1_desc: "Estrategias y planes claros para nutrir tu cuerpo de manera óptima.",
-                feat1_list1: "Guía de Calorías y Macros",
-                feat1_list2: "Listas de Alimentos y Consejos de Compra",
-                feat1_list3: "Recomendaciones de Suplementos",
-                feat2_title: "Entrenamiento",
-                feat2_desc: "Métodos eficientes y probados para un progreso constante en tu entrenamiento.",
-                feat2_list1: "Sistema > Motivación",
-                feat2_list2: "Actividad Diaria (NEAT) y Recuperación",
-                feat2_list3: "Progresión y Gestión del Volumen",
-                feat3_title: "Mentalidad",
-                feat3_desc: "Desarrolla la fortaleza mental para perseguir constantemente tus objetivos.",
-                feat3_list1: "La consistencia supera a la intensidad",
-                feat3_list2: "Motivación vs. Disciplina",
-                feat3_list3: "Fortaleza mental en el día a día",
-                footer: "&copy; 2026 INSHAPE MIND. Todos los derechos reservados.",
-                impressum_link: "Aviso Legal",
-                datenschutz_link: "Política de Privacidad",
-                rec_title: "Recomendaciones · Publicidad",
-                rec_creatine_title: "ESN Ultrapure Creatine Monohydrate",
-                rec_creatine_desc: "Monohidrato de creatina 100 % puro, sin aditivos, molido ultrafino. Uno de los suplementos más estudiados.",
-                rec_shaker_title: "BlenderBottle Strada",
-                rec_shaker_desc: "Botella térmica de 710 ml aislada al vacío con sistema de mezcla. Acero inoxidable, antifugas, negro mate. Shaker y botella en uno.",
-                rec_button: "Ver en Amazon*",
-                rec_disclaimer: "Publicidad: esta página contiene enlaces de afiliados (*). Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.",
-                social_title: "Sigue a INSHAPE MIND",
-                nl_eyebrow: "DROP DE ROPA",
-                nl_title: "DROP 01.<br>QUIEN LLEGA PRIMERO, ENTRA PRIMERO.",
-                nl_sub: "Piezas limitadas. La lista tiene acceso primero.",
-                nl_button: "UNIRME A LA LISTA",
-                nl_placeholder: "Tu email",
-                nl_consent: "Al suscribirte aceptas recibir emails de INSHAPE MIND. Puedes darte de baja cuando quieras. Primero te enviaremos un email de confirmación.",
-                nl_privacy: "Política de Privacidad",
-                nl_success: "Casi listo – confirma tu email.",
-                nl_success_sub: "Te acabamos de enviar un enlace de confirmación. Revisa también la carpeta de spam.",
-                nl_err_invalid: "Introduce un email válido.",
-                nl_err_generic: "No ha funcionado. Inténtalo de nuevo en un momento.",
-                nl_close: "Cerrar",
-                nl_footer: "Lista Drop 01",
-            },
-            fr: {
-                headline: "BUILT <span class='not-text'>NOT</span> BORN",
-                app_coming: "Application Inshape à venir !",
-                subtitle: "Ton guide pour la nutrition, l'entraînement et un mental indestructible.",
-                cta: "Obtenir le Blueprint",
-                price_info: "Paiement unique 12,60 € + TVA · remboursement sous 14 jours",
-                feat1_title: "Nutrition",
-                feat1_desc: "Des stratégies et des plans clairs pour nourrir votre corps de manière optimale.",
-                feat1_list1: "Guide des Calories et Macros",
-                feat1_list2: "Listes d'aliments et Conseils d'achat",
-                feat1_list3: "Recommandations de Suppléments",
-                feat2_title: "Entraînement",
-                feat2_desc: "Des méthodes efficaces et éprouvées pour progresser régulièrement à l'entraînement.",
-                feat2_list1: "Système > Motivation",
-                feat2_list2: "Activité Quotidienne (NEAT) et Récupération",
-                feat2_list3: "Progression et Gestion du Volume",
-                feat3_title: "État d'esprit",
-                feat3_desc: "Développez la force mentale pour poursuivre constamment vos objectifs.",
-                feat3_list1: "La cohérence bat l'intensité",
-                feat3_list2: "Motivation vs. Discipline",
-                feat3_list3: "Force mentale au quotidien",
-                footer: "&copy; 2026 INSHAPE MIND. Tous droits réservés.",
-                impressum_link: "Mentions légales",
-                datenschutz_link: "Politique de confidentialité",
-                rec_title: "Recommandations · Publicité",
-                rec_creatine_title: "ESN Ultrapure Creatine Monohydrate",
-                rec_creatine_desc: "Créatine monohydrate 100 % pure, sans additifs, finement moulue. L'un des compléments les plus étudiés.",
-                rec_shaker_title: "BlenderBottle Strada",
-                rec_shaker_desc: "Bouteille isotherme sous vide de 710 ml avec système de mélange. Inox, anti-fuite, noir mat. Shaker et gourde en un.",
-                rec_button: "Voir sur Amazon*",
-                rec_disclaimer: "Publicité : cette page contient des liens d'affiliation (*). En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.",
-                social_title: "Suis INSHAPE MIND",
-                nl_eyebrow: "DROP VÊTEMENTS",
-                nl_title: "DROP 01.<br>PREMIER ARRIVÉ, PREMIER SERVI.",
-                nl_sub: "Quantités limitées. La liste a accès en premier.",
-                nl_button: "REJOINS LA LISTE",
-                nl_placeholder: "Ton e-mail",
-                nl_consent: "En t'inscrivant, tu acceptes de recevoir des e-mails d'INSHAPE MIND. Désinscription possible à tout moment. Tu recevras d'abord un e-mail de confirmation.",
-                nl_privacy: "Politique de confidentialité",
-                nl_success: "Presque fini – confirme ton e-mail.",
-                nl_success_sub: "Nous venons de t'envoyer un lien de confirmation. Regarde aussi dans tes spams.",
-                nl_err_invalid: "Saisis une adresse e-mail valide.",
-                nl_err_generic: "Ça n'a pas marché. Réessaie dans un instant.",
-                nl_close: "Fermer",
-                nl_footer: "Liste Drop 01",
-            }
-        };
-
-        function changeLanguage(lang) {
-            document.documentElement.lang = lang;
-            const elements = document.querySelectorAll('[data-i18n]');
-            elements.forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if (translations[lang] && translations[lang][key]) {
-                    el.innerHTML = translations[lang][key];
-                }
-            });
-            document.querySelectorAll('[data-i18n-ph]').forEach(el => {
-                const t = translations[lang] && translations[lang][el.getAttribute('data-i18n-ph')];
-                if (t) el.setAttribute('placeholder', t);
-            });
-            document.querySelectorAll('[data-i18n-aria]').forEach(el => {
-                const t = translations[lang] && translations[lang][el.getAttribute('data-i18n-aria')];
-                if (t) el.setAttribute('aria-label', t);
-            });
-            window.__lang = lang;
-            // Update active flag opacity
-            const flags = document.querySelectorAll('.lang-flags span');
-            flags.forEach(f => f.style.opacity = '0.4');
-            let activeIndex = { 'en':0, 'de':1, 'es':2, 'fr':3 }[lang];
-            if(flags[activeIndex]) flags[activeIndex].style.opacity = '1';
-        }
-
-        // Accordion Icon Toggle
-        document.querySelectorAll('.feature-accordion').forEach(details => {
-            details.addEventListener('toggle', (e) => {
-                const icon = details.querySelector('.icon');
-                if (details.open) {
-                    icon.textContent = '-';
-                } else {
-                    icon.textContent = '+';
-                }
-            });
-        });
-
-        function showLegal(type) {
-            const section = document.getElementById('legal-section');
-            const title = document.getElementById('legal-title');
-            const content = document.getElementById('legal-content-box');
-            
-            const lang = document.documentElement.lang || 'en';
-            const texts = legalTranslations[lang] || legalTranslations['en'];
-            
-            if (type === 'impressum') {
-                title.innerText = document.documentElement.lang === 'de' ? 'Impressum' : 'Legal Notice';
-                content.innerHTML = texts.impressum;
-            } else {
-                title.innerText = document.documentElement.lang === 'de' ? 'Datenschutz' : 'Privacy Policy';
-                content.innerHTML = texts.datenschutz;
-            }
-            
-            section.style.display = 'block';
-            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
-        }
-
-        // ===== Newsletter pop-up (Drop 01) =====
-        (function () {
-            const modal = document.getElementById('nl-modal');
-            const backdrop = document.getElementById('nl-backdrop');
-            const form = document.getElementById('nl-form');
-            const email = document.getElementById('nl-email');
-            const errBox = document.getElementById('nl-error');
-            const btn = document.getElementById('nl-submit');
-            const success = document.getElementById('nl-success');
-            const KEY_DISMISS = 'nl_dismissed_at', KEY_DONE = 'nl_done';
-            const SNOOZE_MS = 14 * 24 * 60 * 60 * 1000;
-            let opened = false, lastFocus = null;
-
-            function store(get, k, v) {
-                try { return get ? localStorage.getItem(k) : localStorage.setItem(k, v); } catch (e) { return null; }
-            }
-            function t(key) {
-                const l = window.__lang || 'en';
-                return (translations[l] && translations[l][key]) || translations.en[key];
-            }
-            function suppressed() {
-                if (store(true, KEY_DONE)) return true;
-                const d = parseInt(store(true, KEY_DISMISS) || '0', 10);
-                return d && Date.now() - d < SNOOZE_MS;
-            }
-            function openModal(force) {
-                if (opened) return;
-                if (!force && suppressed()) return;
-                opened = true;
-                lastFocus = document.activeElement;
-                backdrop.hidden = false; modal.hidden = false;
-                requestAnimationFrame(() => { backdrop.classList.add('show'); modal.classList.add('show'); });
-                setTimeout(() => { if (!success.hidden || window.matchMedia('(pointer: coarse)').matches) return; email.focus({ preventScroll: true }); }, 250); // auf Touch-Geräten kein Auto-Fokus (sonst springt die Tastatur auf)
-            }
-            function closeModal() {
-                if (!opened) return;
-                opened = false;
-                backdrop.classList.remove('show'); modal.classList.remove('show');
-                setTimeout(() => { backdrop.hidden = true; modal.hidden = true; }, 250);
-                if (success.hidden) store(false, KEY_DISMISS, String(Date.now()));
-                if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
-            }
-            function showError(msg) { errBox.textContent = msg; errBox.hidden = false; }
-
-            // Trigger: once the visitor has scrolled ~35% of the page
-            function onScroll() {
-                const doc = document.documentElement;
-                const max = doc.scrollHeight - window.innerHeight;
-                if (max > 0 && window.scrollY / max > 0.35) {
-                    window.removeEventListener('scroll', onScroll);
-                    openModal(false);
-                }
-            }
-            window.addEventListener('scroll', onScroll, { passive: true });
-            if (/[?&]nl=1\b/.test(location.search)) window.addEventListener('load', () => openModal(true)); // test link: ?nl=1
-
-            document.getElementById('nl-close').addEventListener('click', closeModal);
-            backdrop.addEventListener('click', closeModal);
-            document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
-            document.getElementById('nl-open').addEventListener('click', e => { e.preventDefault(); openModal(true); });
-            document.getElementById('nl-privacy').addEventListener('click', e => { e.preventDefault(); closeModal(); showLegal('datenschutz'); });
-
-            form.addEventListener('submit', async e => {
-                e.preventDefault();
-                errBox.hidden = true;
-                const val = email.value.trim();
-                if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)) { showError(t('nl_err_invalid')); email.focus(); return; }
-                btn.disabled = true; btn.classList.add('loading');
-                try {
-                    const res = await fetch('/api/subscribe', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify({ email: val, website: document.getElementById('nl-hp').value, lang: window.__lang || 'en' })
-                    });
-                    if (!res.ok) throw new Error('http ' + res.status);
-                    form.hidden = true; success.hidden = false;
-                    store(false, KEY_DONE, '1');
-                } catch (err) {
-                    showError(t('nl_err_generic'));
-                } finally {
-                    btn.disabled = false; btn.classList.remove('loading');
-                }
-            });
-        })();
-
-        window.onload = () => {
-            const userLang = navigator.language || navigator.userLanguage;
-            let startLang = 'en';
-            if(userLang.startsWith('de')) startLang = 'de';
-            else if(userLang.startsWith('es')) startLang = 'es';
-            else if(userLang.startsWith('fr')) startLang = 'fr';
-            
-            changeLanguage(startLang);
-        };
-    </script>
+    <script src="/js/i18n.js"></script>
+    <script src="/js/site.js"></script>
 </body>
 </html>
