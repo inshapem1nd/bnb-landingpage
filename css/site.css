@@ -138,26 +138,25 @@ button { cursor: pointer; }
         radial-gradient(circle at 0 1480px, rgba(245,245,245,.06), transparent 320px),
         var(--bg);
 }
-/* Der Hero passt am Handy in den Bildschirm: --h ist seine Höhe, --fig die Breite der Figur dazu */
+/* Der Hero passt am Handy in den Bildschirm: --h ist seine Höhe, --head der Scheitel, --fig die Breite der Figur dazu */
 .hero {
-    --h: clamp(620px, 100vh, 816px); --fig: calc((var(--h) - 290px) / 1.2);
+    --h: clamp(620px, 100vh, 740px); --head: 126px; --fig: calc((var(--h) - 190px - var(--head)) / 1.2);
     position: relative; height: var(--h); margin-top: -66px; overflow: hidden;
     background: radial-gradient(ellipse calc(var(--fig) * .43) 18px at 50% calc(var(--h) - 194px), rgba(0,0,0,.7), transparent), radial-gradient(ellipse 310px calc(var(--h) * .49) at 50% calc(var(--h) * .42), #5c5c5c 0, #4a4a4a 28%, #2a2a2a 58%, #111 82%, transparent), var(--bg);
 }
-@supports (height: 100svh) { .hero { --h: clamp(620px, 100svh, 816px); } }
-/* "INSHAPE MIND" in einer Zeile auf Nackenhöhe hinter der Figur */
-.hero-mark { position: absolute; left: 50%; top: calc(100px + var(--fig) * .149 - min(100vw - 28px, 420px) * .079); width: calc(100% - 28px); max-width: 420px; transform: translateX(-50%); }
+@supports (height: 100svh) { .hero { --h: clamp(620px, 100svh, 740px); } }
+/* "INSHAPE / MIND" zweizeilig hinter der Figur */
+.hero-mark { position: absolute; left: 50%; top: 70px; width: calc(100% - 28px); max-width: 420px; transform: translateX(-50%); }
 .hero-mark svg { width: 100%; height: auto; }
-.hero-mark svg:first-child { display: none; }
+.hero-mark .mark-line { display: none; }
 /* Freigestellte Figur, von Kopf bis Fuß sichtbar */
-.hero-figure { position: absolute; left: 50%; top: calc(100px - var(--fig) * .175); width: var(--fig); max-width: none; height: auto; transform: translateX(-50%); }
-/* Vorherige Handy-Version zum Vergleichen (?handy=alt): zweizeilige Schrift über der Figur */
+.hero-figure { position: absolute; left: 50%; top: calc(var(--head) - var(--fig) * .175); width: var(--fig); max-width: none; height: auto; transform: translateX(-50%); }
+/* Nur zum Vergleichen am Handy (?handy=einzeilig): eine Zeile auf Nackenhöhe */
 @media (max-width: 799px) {
-    .handy-alt { --h: 962px; background: radial-gradient(ellipse 150px 16px at 50% 763px, rgba(0,0,0,.7), transparent), radial-gradient(ellipse 300px 330px at 50% 530px, #5c5c5c 0, #4a4a4a 28%, #2a2a2a 58%, #111 82%, transparent), var(--bg); }
-    .handy-alt .hero-mark { top: 88px; }
-    .handy-alt .hero-mark svg:first-child { display: block; }
-    .handy-alt .hero-mark .mark-line { display: none; }
-    .handy-alt .hero-figure { top: 284px; width: 350px; }
+    .handy-einzeilig { --head: 100px; }
+    .handy-einzeilig .hero-mark { top: calc(var(--head) + var(--fig) * .149 - min(100vw - 28px, 420px) * .079); }
+    .handy-einzeilig .hero-mark svg:first-child { display: none; }
+    .handy-einzeilig .hero-mark .mark-line { display: block; }
 }
 .hero-card { position: absolute; z-index: 2; left: 50%; bottom: 18px; width: calc(100% - 28px); max-width: 420px; transform: translateX(-50%); border-radius: 26px; padding: 18px; }
 .hero-card h2 { font-size: 22px; font-weight: 600; }
@@ -304,6 +303,8 @@ button { cursor: pointer; }
     /* Desktop: "INSHAPE MIND" in einer Zeile, mittig auf Nackenhöhe hinter der Figur, Karte daneben, damit die Füße frei bleiben */
     .hero { --fig: min(620px, 43.05vw); height: calc(var(--fig) * 1.54); background: radial-gradient(ellipse calc(var(--fig) * .43) calc(var(--fig) * .04) at 50% calc(var(--fig) * 1.468), rgba(0,0,0,.7), transparent), radial-gradient(ellipse calc(var(--fig) * 1.25) calc(var(--fig) * .84) at 50% calc(var(--fig) * .7), #5c5c5c 0, #4a4a4a 28%, #2a2a2a 58%, #111 82%, transparent), var(--bg); }
     .hero-mark { top: calc(var(--fig) * .2726); width: calc(var(--fig) * 1.903); max-width: none; }
+    .hero-mark svg:first-child { display: none; }
+    .hero-mark .mark-line { display: block; }
     .hero-figure { top: calc(var(--fig) * .1); width: var(--fig); }
     .hero-card { left: calc(50% + var(--fig) * .37); bottom: calc(var(--fig) * .24); width: max(262px, var(--fig) * .5815); transform: none; }
     .home-section { padding-top: 56px; }
