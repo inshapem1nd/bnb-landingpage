@@ -44,6 +44,7 @@ window.I18N = {
         red: ['Dark red', 'Dunkelrot', 'Rouge foncé', 'Rojo oscuro'],
         green: ['Forest green', 'Waldgrün', 'Vert forêt', 'Verde bosque'],
         blue: ['Blue', 'Blau', 'Bleu', 'Azul'],
+        black: ['Black', 'Schwarz', 'Noir', 'Negro'],
 
         // Blueprint
         bp_title: ['The<br>Blueprint', 'Der<br>Blueprint', 'Le<br>Blueprint', 'El<br>Blueprint'],

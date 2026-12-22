@@ -185,6 +185,8 @@ button { cursor: pointer; }
 .c-red { background: #8E1B24; }
 .c-green { background: #245C3C; }
 .c-blue { background: #2446A0; }
+.c-black { background: #141416; }
+.dots .c-black { box-shadow: 0 0 0 1px rgba(255,255,255,.45); }
 .decide { padding: 22px; margin-top: 14px; }
 .decide h2 { font-size: 22px; font-weight: 600; }
 .decide p { font-size: 13px; color: var(--text-2); margin: 6px 0 16px; }
@@ -202,8 +204,8 @@ button { cursor: pointer; }
 .stage-title p { font-size: 13px; letter-spacing: .25em; line-height: 1.4; text-transform: uppercase; }
 .stage-hoodie { position: absolute; left: 0; right: 0; top: 180px; bottom: 176px; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle closest-side at 50% 50%, rgba(255,255,255,.2), rgba(255,255,255,0)); }
 .stage-hoodie img { width: auto; height: 100%; max-height: 352px; max-width: 330px; object-fit: contain; }
-.stage-prev { position: absolute; right: 14px; bottom: 168px; width: 88px; height: 104px; border-radius: 22px; display: flex; align-items: center; justify-content: center; }
-.stage-prev-img { position: absolute; right: 19px; bottom: 178px; width: 78px; height: 84px; object-fit: contain; }
+.stage-prev { position: absolute; right: 14px; bottom: 166px; width: 62px; height: 72px; border-radius: 18px; }
+.stage-prev-img { position: absolute; right: 20px; bottom: 173px; width: 50px; height: 58px; object-fit: contain; }
 .stage-panel { position: absolute; left: 14px; right: 14px; bottom: 14px; border-radius: 30px; padding: 14px; }
 .swatches { display: flex; align-items: center; gap: 12px; padding: 0 2px; margin-bottom: 14px; font-size: 13px; }
 .swatches button { width: 48px; height: 48px; border-radius: 24px; border: 3px solid rgba(255,255,255,.15); padding: 0; }
@@ -326,8 +328,8 @@ button { cursor: pointer; }
     .stage-hoodie { top: 150px; bottom: 190px; background: radial-gradient(circle closest-side at 50% 50%, rgba(255,255,255,.22), rgba(255,255,255,0)); }
     .stage-hoodie img { max-height: 620px; max-width: 580px; }
     .stage-panel { left: 50%; right: auto; width: 440px; bottom: 24px; transform: translateX(-50%); }
-    .stage-prev { right: auto; left: calc(50% + 236px); bottom: 24px; width: 124px; height: 142px; }
-    .stage-prev-img { right: auto; left: calc(50% + 243px); bottom: 36px; width: 110px; height: 118px; }
+    .stage-prev { right: auto; left: calc(50% + 236px); bottom: 24px; width: 92px; height: 106px; }
+    .stage-prev-img { right: auto; left: calc(50% + 245px); bottom: 34px; width: 74px; height: 86px; }
 }
 @media (min-width: 800px) and (max-width: 1099px) {
     .stage-hoodie { top: 210px; }

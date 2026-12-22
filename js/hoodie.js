@@ -5,7 +5,8 @@
     const COLOURS = [
         { key: 'red', bg: '#3A0A0F', img: '/img/hoodie-rot.png' },
         { key: 'green', bg: '#0C2517', img: '/img/hoodie-gruen.png' },
-        { key: 'blue', bg: '#0B1738', img: '/img/hoodie-blau.png' }
+        { key: 'blue', bg: '#0B1738', img: '/img/hoodie-blau.png' },
+        { key: 'black', bg: '#3A3A3D', img: '/img/hoodie-schwarz.png' }
     ];
     const stage = document.querySelector('.stage');
     const main = document.getElementById('hoodie-main');
@@ -54,7 +55,7 @@
         if (startX === null) return;
         const dx = e.clientX - startX, dy = e.clientY - startY;
         startX = null;
-        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) show((current + (dx < 0 ? 1 : 2)) % 3);
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) show((current + (dx < 0 ? 1 : COLOURS.length - 1)) % COLOURS.length);
     });
 
     document.addEventListener('langchange', label);
