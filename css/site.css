@@ -162,7 +162,7 @@ button { cursor: pointer; }
 .video { border-radius: 22px; overflow: hidden; padding: 8px; }
 .video-play { position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; padding: 0; border: 0; border-radius: 16px; overflow: hidden; background: none; cursor: pointer; }
 .video-play img { width: 100%; height: 100%; object-fit: cover; }
-.video-play svg { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; transform: translate(-50%, -50%); }
+.video-play svg { position: absolute; left: 50%; top: 76%; width: 56px; height: 56px; transform: translate(-50%, -50%); }
 .video-play:focus-visible { outline-offset: -4px; }
 .video-note { font-size: 11px; line-height: 1.45; color: var(--text-2); padding: 10px 6px 0; }
 .video-note a { color: inherit; }
@@ -216,9 +216,6 @@ button { cursor: pointer; }
 .stage-title h1 { font-size: 52px; line-height: 1.1; font-weight: 800; }
 .stage-title p { font-size: 13px; letter-spacing: .25em; line-height: 1.4; text-transform: uppercase; }
 .stage-hoodie { position: absolute; left: 0; right: 0; top: 180px; bottom: 176px; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle closest-side at 50% 50%, rgba(255,255,255,.2), rgba(255,255,255,0)); }
-/* Schwarz auf Schwarz: helleres Studiolicht hinter dem Hoodie */
-.stage-hoodie::before { content: ""; position: absolute; left: 50%; top: 50%; width: 560px; height: 520px; transform: translate(-50%, -50%); background: radial-gradient(closest-side, rgba(255,255,255,.34), rgba(255,255,255,.26) 35%, rgba(255,255,255,.12) 68%, rgba(255,255,255,0)); opacity: 0; transition: opacity .7s; }
-.stage[data-show="black"] .stage-hoodie::before { opacity: 1; }
 .stage-hoodie img { position: relative; width: auto; height: 100%; max-height: 352px; max-width: 330px; object-fit: contain; }
 .stage-prev { position: absolute; right: 14px; bottom: 166px; width: 62px; height: 72px; border-radius: 18px; }
 .stage-prev-img { position: absolute; right: 20px; bottom: 173px; width: 50px; height: 58px; object-fit: contain; }

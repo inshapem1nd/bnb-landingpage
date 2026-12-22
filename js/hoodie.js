@@ -32,7 +32,6 @@
         main.src = COLOURS[next].img;
         current = next;
         document.body.style.setProperty('--drop-bg', COLOURS[next].bg);
-        stage.dataset.show = COLOURS[next].key;
         label();
         if (calm.matches || !main.animate) return;
 
