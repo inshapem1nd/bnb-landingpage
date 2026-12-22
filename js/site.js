@@ -187,6 +187,15 @@
     // Alte Links: /?nl=1 und /#drop öffnen das Pop-up
     if (onHome && (/[?&]nl=1\b/.test(location.search) || location.hash === '#drop')) openNl();
 
+    /* ---------- Zurück-Pfeil: vorherige Seite, bei direktem Einstieg die Startseite (href) ---------- */
+    const back = $('.nav-back');
+    if (back) back.addEventListener('click', e => {
+        if (history.length > 1 && document.referrer.startsWith(location.origin + '/')) {
+            e.preventDefault();
+            history.back();
+        }
+    });
+
     /* ---------- Videos: TikTok und Instagram erst nach dem Antippen laden ---------- */
     const videos = $$('.video');
     const closeVideo = box => {

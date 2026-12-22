@@ -6,6 +6,7 @@ window.I18N = {
         skip: ['Skip to content', 'Zum Inhalt', 'Aller au contenu', 'Ir al contenido'],
         menu: ['Menu', 'Menü', 'Menu', 'Menú'],
         close: ['Close', 'Schließen', 'Fermer', 'Cerrar'],
+        back: ['Back', 'Zurück', 'Retour', 'Volver'],
         change_lang: ['Change language', 'Sprache wechseln', 'Changer de langue', 'Cambiar idioma'],
         nav_home: ['Home', 'Start', 'Accueil', 'Inicio'],
         nav_drop: ['Drop 01', 'Drop 01', 'Drop 01', 'Drop 01'],
