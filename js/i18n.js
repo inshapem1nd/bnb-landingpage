@@ -54,7 +54,9 @@ window.I18N = {
 
         // Blueprint
         bp_title: ['The<br>Blueprint', 'Der<br>Blueprint', 'Le<br>Blueprint', 'El<br>Blueprint'],
-        bp_shot: ['Screenshot of the Blueprint', 'Screenshot des Blueprints', 'Capture d’écran du Blueprint', 'Captura de pantalla del Blueprint'],
+        bp_shot_today: ['Screenshot of the Blueprint: Today, with protein, training and weight', 'Screenshot des Blueprints: Heute, mit Protein, Training und Gewicht', 'Capture d’écran du Blueprint: Aujourd’hui, avec protéines, entraînement et poids', 'Captura de pantalla del Blueprint: Hoy, con proteínas, entrenamiento y peso'],
+        bp_shot_wiki: ['Screenshot of the Blueprint: Wiki, with training and nutrition', 'Screenshot des Blueprints: Wiki, mit Training und Ernährung', 'Capture d’écran du Blueprint: Wiki, avec entraînement et nutrition', 'Captura de pantalla del Blueprint: Wiki, con entrenamiento y nutrición'],
+        bp_shot_insights: ['Screenshot of the Blueprint: Insights, with your recent days at a glance', 'Screenshot des Blueprints: Insights, mit den letzten Tagen im Überblick', 'Capture d’écran du Blueprint: Insights, avec les derniers jours en un coup d’œil', 'Captura de pantalla del Blueprint: Insights, con los últimos días de un vistazo'],
         bp_cut: ['Cut', 'Cut', 'Sèche', 'Definición'],
         bp_build: ['Build', 'Aufbau', 'Prise de masse', 'Volumen'],
         bp_nutrition: ['Nutrition', 'Ernährung', 'Nutrition', 'Nutrición'],

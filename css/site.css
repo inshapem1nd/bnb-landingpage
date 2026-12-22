@@ -230,7 +230,10 @@ button { cursor: pointer; }
 .swatches button[aria-pressed="true"] { border-color: #fff; }
 
 /* ---------- Blueprint ---------- */
-.shot { height: 260px; }
+.shots { display: flex; gap: 12px; margin: 0 -14px; padding: 0 14px; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 14px; scrollbar-width: none; }
+.shots::-webkit-scrollbar { display: none; }
+.shots li { flex: 0 0 62%; max-width: 260px; padding: 5px; border-radius: 30px; background: #0c0c10; border: 1px solid rgba(255,255,255,.22); scroll-snap-align: start; }
+.shots img { display: block; width: 100%; height: auto; aspect-ratio: 720 / 1413; object-fit: cover; object-position: bottom; border-radius: 25px; }
 .chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
 .chips li { display: flex; align-items: flex-end; height: 96px; padding: 14px; border-radius: 22px; font-size: 18px; font-weight: 600; }
 .chips, .plain { list-style: none; padding: 0; }
@@ -333,9 +336,8 @@ button { cursor: pointer; }
     .decide p { margin-bottom: 0; }
     .decide .btn { grid-column: 2; grid-row: 1 / span 2; }
 
-    .split { display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px; }
-    .split .shot { height: 100%; min-height: 440px; }
-    .split .chips { margin-top: 0; }
+    .shots { gap: 16px; margin: 0; padding: 0; }
+    .shots li { flex: 1 1 0; max-width: none; }
     .about-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
     .about-grid .card { margin: 0; padding: 28px; display: flex; align-items: center; }
     .about-photo { grid-column: 2; grid-row: 1 / span 2; height: 100%; min-height: 520px; margin: 0; }
@@ -345,7 +347,6 @@ button { cursor: pointer; }
     .stage-title { top: 60px; left: 24px; }
     .stage-title p { font-size: 14px; }
     .stage-hoodie { top: 150px; bottom: 190px; background: radial-gradient(circle closest-side at 50% 50%, rgba(255,255,255,.22), rgba(255,255,255,0)); }
-    .stage-hoodie::before { width: 960px; height: 860px; }
     .stage-hoodie img { max-height: 620px; max-width: 580px; }
     .stage-panel { left: 50%; right: auto; width: 440px; bottom: 24px; transform: translateX(-50%); }
     .stage-prev { right: auto; left: calc(50% + 236px); bottom: 24px; width: 92px; height: 106px; }
@@ -356,4 +357,9 @@ button { cursor: pointer; }
 }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+@media (min-width: 1000px) {
+    .split { display: grid; grid-template-columns: 1.9fr 1fr; gap: 20px; align-items: start; }
+    .split .chips { margin-top: 0; }
 }
