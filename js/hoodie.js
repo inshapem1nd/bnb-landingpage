@@ -3,8 +3,8 @@
     'use strict';
 
     const COLOURS = [
-        { key: 'black', bg: '#050506', img: '/img/hoodie-schwarz.png' },
-        { key: 'stone', bg: '#3B372D', img: '/img/hoodie-stone.png' }
+        { key: 'black', bg: '#050506', img: '/img/hoodie-schwarz.png', back: '/img/hoodie-schwarz-back.png' },
+        { key: 'stone', bg: '#3B372D', img: '/img/hoodie-stone.png', back: '/img/hoodie-stone-back.png' }
     ];
     const stage = document.querySelector('.stage');
     const main = document.getElementById('hoodie-main');
@@ -13,8 +13,21 @@
     const buttons = Array.from(document.querySelectorAll('[data-colour]'));
     const calm = matchMedia('(prefers-reduced-motion: reduce)');
     let current = 0;
+    let side = 'front';
+    const sides = Array.from(document.querySelectorAll('[data-side]'));
+    const src = i => side === 'back' ? COLOURS[i].back : COLOURS[i].img;
 
-    COLOURS.forEach(c => { new Image().src = c.img; });
+    COLOURS.forEach(c => { new Image().src = c.img; new Image().src = c.back; });
+
+    function turn(next) {
+        if (next === side) return;
+        side = next;
+        main.src = src(current);
+        prev.src = src((current + 1) % COLOURS.length);
+        sides.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.side === side)));
+        if (!calm.matches && main.animate) main.animate([{ transform: 'scaleX(.05)' }, { transform: 'none' }], { duration: 350, easing: 'ease-out' });
+    }
+    sides.forEach(b => b.addEventListener('click', () => turn(b.dataset.side)));
 
     function label() {
         const text = window.SITE.t(COLOURS[current].key);
@@ -26,8 +39,8 @@
     function show(next) {
         if (next === current) return;
         const from = main.getBoundingClientRect(), to = prev.getBoundingClientRect();
-        prev.src = COLOURS[current].img;
-        main.src = COLOURS[next].img;
+        prev.src = src(current);
+        main.src = src(next);
         current = next;
         document.body.style.setProperty('--drop-bg', COLOURS[next].bg);
         label();
@@ -53,7 +66,8 @@
         if (startX === null) return;
         const dx = e.clientX - startX, dy = e.clientY - startY;
         startX = null;
-        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) show((current + (dx < 0 ? 1 : COLOURS.length - 1)) % COLOURS.length);
+        if (Math.abs(dx) < 8 && Math.abs(dy) < 8 && e.target === main) turn(side === 'front' ? 'back' : 'front');
+        else if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) show((current + (dx < 0 ? 1 : COLOURS.length - 1)) % COLOURS.length);
     });
 
     document.addEventListener('langchange', label);

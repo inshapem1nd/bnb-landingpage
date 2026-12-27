@@ -204,6 +204,14 @@ button { cursor: pointer; }
 .decide h2 { font-size: 22px; font-weight: 600; }
 .decide p { font-size: 13px; color: var(--text-2); margin: 6px 0 16px; }
 
+/* ---------- Vorne / Hinten ---------- */
+.sides { display: flex; gap: 2px; padding: 3px; border-radius: 20px; background: rgba(12,12,16,.55); }
+.sides button { border: 0; border-radius: 17px; padding: 8px 14px; font: inherit; font-size: 12px; color: #fff; background: transparent; }
+.sides button[aria-pressed="true"] { background: #fff; color: #050506; }
+.sides-photo { position: absolute; right: 10px; bottom: 10px; }
+.swatches .sides-panel { margin-left: auto; }
+.swatches .sides button { width: auto; height: auto; border: 0; border-radius: 17px; padding: 8px 14px; }
+
 /* ---------- Hoodie-Farben ---------- */
 .page-hoodie { background: var(--drop-bg, #050506); transition: background-color .7s; }
 .stage {
