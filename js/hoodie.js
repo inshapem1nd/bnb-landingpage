@@ -3,8 +3,8 @@
     'use strict';
 
     const COLOURS = [
-        { key: 'black', bg: '#050506', img: '/img/hoodie-schwarz.png', back: '/img/hoodie-schwarz-back.png' },
-        { key: 'stone', bg: '#3B372D', img: '/img/hoodie-stone.png', back: '/img/hoodie-stone-back.png' }
+        { key: 'black', bg: '#050506', img: '/img/hoodie-schwarz.webp', back: '/img/hoodie-schwarz-back.webp' },
+        { key: 'stone', bg: '#3B372D', img: '/img/hoodie-stone.webp', back: '/img/hoodie-stone-back.webp' }
     ];
     const stage = document.querySelector('.stage');
     const main = document.getElementById('hoodie-main');
