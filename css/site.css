@@ -197,9 +197,7 @@ button { cursor: pointer; }
 .product-note { font-size: 13px; color: var(--text-2); margin-top: 4px; }
 .dots { display: flex; gap: 6px; margin-top: 8px; }
 .dots span { width: 14px; height: 14px; border-radius: 7px; }
-.c-red { background: #8E1B24; }
-.c-green { background: #245C3C; }
-.c-blue { background: #2446A0; }
+.c-stone { background: #c1b8a1; }
 .c-black { background: #050506; }
 .dots .c-black { box-shadow: 0 0 0 1px rgba(255,255,255,.45); }
 .decide { padding: 22px; margin-top: 14px; }

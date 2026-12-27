@@ -4,9 +4,7 @@
 
     const COLOURS = [
         { key: 'black', bg: '#050506', img: '/img/hoodie-schwarz.png' },
-        { key: 'red', bg: '#3A0A0F', img: '/img/hoodie-rot.png' },
-        { key: 'green', bg: '#0C2517', img: '/img/hoodie-gruen.png' },
-        { key: 'blue', bg: '#0B1738', img: '/img/hoodie-blau.png' }
+        { key: 'stone', bg: '#3B372D', img: '/img/hoodie-stone.png' }
     ];
     const stage = document.querySelector('.stage');
     const main = document.getElementById('hoodie-main');

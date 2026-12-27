@@ -44,9 +44,7 @@ window.I18N = {
         // Hoodie-Farben
         preview_sub: ['Coming soon · Colour preview', 'Kommt bald · Farbvorschau', 'Bientôt · Aperçu couleurs', 'Muy pronto · Colores'],
         colours: ['Colours', 'Farben', 'Couleurs', 'Colores'],
-        red: ['Dark red', 'Dunkelrot', 'Rouge foncé', 'Rojo oscuro'],
-        green: ['Forest green', 'Waldgrün', 'Vert forêt', 'Verde bosque'],
-        blue: ['Blue', 'Blau', 'Bleu', 'Azul'],
+        stone: ['Stone', 'Stone', 'Stone', 'Stone'],
         black: ['Black', 'Schwarz', 'Noir', 'Negro'],
 
         // Blueprint
