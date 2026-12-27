@@ -72,4 +72,6 @@
 
     document.addEventListener('langchange', label);
     label();
+    // Farbe aus der Produktkarte übernehmen (/hoodie.html#stone)
+    show(Math.max(0, COLOURS.findIndex(c => '#' + c.key === location.hash)));
 })();

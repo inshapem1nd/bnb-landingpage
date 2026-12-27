@@ -197,6 +197,12 @@ button { cursor: pointer; }
 .product-note { font-size: 13px; color: var(--text-2); margin-top: 4px; }
 .dots { display: flex; gap: 6px; margin-top: 8px; }
 .dots span { width: 14px; height: 14px; border-radius: 7px; }
+.dots button { width: 26px; height: 26px; border-radius: 13px; border: 2px solid transparent; padding: 0; background-clip: content-box; }
+.dots button.c-black { background: #050506 content-box; box-shadow: inset 0 0 0 1px rgba(255,255,255,.45); }
+.dots button.c-stone { background: #c1b8a1 content-box; }
+.dots button[aria-pressed="true"] { border-color: #fff; }
+.product .photo.tint { overflow: hidden; background: radial-gradient(circle closest-side at 50% 50%, rgba(255,255,255,.22), rgba(255,255,255,0)), var(--tint, #050506); transition: background-color .7s; }
+.product .photo.tint img { position: absolute; inset: 7% 7% 12%; width: 86%; height: 81%; object-fit: contain; }
 .c-stone { background: #c1b8a1; }
 .c-black { background: #050506; }
 .dots .c-black { box-shadow: 0 0 0 1px rgba(255,255,255,.45); }
