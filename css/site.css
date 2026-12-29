@@ -200,6 +200,8 @@ button { cursor: pointer; }
 .dots button { width: 26px; height: 26px; border-radius: 13px; border: 2px solid transparent; padding: 0; background-clip: content-box; }
 .dots button.c-black { background: #050506 content-box; box-shadow: inset 0 0 0 1px rgba(255,255,255,.45); }
 .dots button.c-stone { background: #c1b8a1 content-box; }
+.dots button.c-khaki { background: #6E6B4D content-box; }
+.dots button.c-dust { background: #dcccb4 content-box; }
 .dots button[aria-pressed="true"] { border-color: #fff; }
 .product .photo.tint { overflow: hidden; background: radial-gradient(circle closest-side at 50% 50%, rgba(255,255,255,.22), rgba(255,255,255,0)), var(--tint, #050506); transition: background-color .7s; }
 .product .photo.tint img { position: absolute; inset: 7% 7% 12%; width: 86%; height: 81%; object-fit: contain; }

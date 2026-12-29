@@ -47,6 +47,8 @@ window.I18N = {
         front: ['Front', 'Vorne', 'Face', 'Frente'],
         back_side: ['Back', 'Hinten', 'Dos', 'Espalda'],
         stone: ['Stone', 'Stone', 'Stone', 'Stone'],
+        khaki: ['Khaki', 'Khaki', 'Kaki', 'Caqui'],
+        dust: ['Desert Dust', 'Desert Dust', 'Desert Dust', 'Desert Dust'],
         black: ['Black', 'Schwarz', 'Noir', 'Negro'],
 
         // Blueprint
