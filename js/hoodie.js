@@ -1,12 +1,20 @@
-/* Hoodie-Farben. Neues Foto pro Farbe: nur die PNG-Datei unter img/ austauschen. */
+/* Farbansicht für Hoodie und T-Shirt. Neues Foto pro Farbe: nur die Datei unter img/ austauschen. */
 (function () {
     'use strict';
 
-    const COLOURS = [
-        { key: 'black', bg: '#050506', img: '/img/hoodie-schwarz.webp', back: '/img/hoodie-schwarz-back.webp' },
-        { key: 'stone', bg: '#3B372D', img: '/img/hoodie-stone.webp', back: '/img/hoodie-stone-back.webp' }
-    ];
     const stage = document.querySelector('.stage');
+    const kind = stage.dataset.product || 'hoodie';
+    const ALL = {
+        black: { file: 'schwarz', bg: '#050506' },
+        stone: { file: 'stone', bg: '#3B372D' },
+        khaki: { file: 'khaki', bg: '#2E2D20' },
+        dust: { file: 'dust', bg: '#43392C' }
+    };
+    // Welche Farben es gibt, steht als Farbknöpfe in der Seite
+    const COLOURS = Array.from(document.querySelectorAll('[data-colour]')).map(b => {
+        const c = ALL[b.dataset.colour], base = '/img/' + kind + '-' + c.file;
+        return { key: b.dataset.colour, bg: c.bg, img: base + '.webp', back: base + '-back.webp' };
+    });
     const main = document.getElementById('hoodie-main');
     const prev = document.getElementById('hoodie-prev');
     const name = document.getElementById('hoodie-name');
@@ -32,7 +40,7 @@
     function label() {
         const text = window.SITE.t(COLOURS[current].key);
         name.textContent = text;
-        main.alt = window.SITE.t('hoodie') + ', ' + text;
+        main.alt = window.SITE.t(kind) + ', ' + text;
         buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(i === current)));
     }
 

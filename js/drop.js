@@ -8,7 +8,6 @@
         khaki: { file: 'khaki', bg: '#2E2D20' },
         dust: { file: 'dust', bg: '#43392C' }
     };
-    const link = document.getElementById('view-colours');
 
     document.querySelectorAll('[data-product]').forEach(product => {
         const kind = product.dataset.product;
@@ -16,6 +15,7 @@
         const card = img.parentElement;
         const sides = Array.from(product.querySelectorAll('[data-side]'));
         const tints = Array.from(product.querySelectorAll('[data-tint]'));
+        const link = product.querySelector('.btn-glass');
         const src = (c, s) => '/img/' + kind + '-' + COLOURS[c].file + (s === 'back' ? '-back' : '') + '.webp';
         let colour = 'black', side = 'front', startX = null;
         tints.forEach(b => ['front', 'back'].forEach(s => { new Image().src = src(b.dataset.tint, s); }));
@@ -25,7 +25,7 @@
             card.style.setProperty('--tint', COLOURS[colour].bg);
             sides.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.side === side)));
             tints.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.tint === colour)));
-            if (kind === 'hoodie') link.href = '/hoodie.html#' + colour;
+            link.href = '/' + kind + '.html#' + colour;
         }
         const flip = () => { side = side === 'front' ? 'back' : 'front'; render(); };
 
