@@ -3,7 +3,7 @@
 (function () {
     'use strict';
 
-    const PRICE = { hoodie: 89, tshirt: 39 };               // in Euro, Endpreis (Kleinunternehmer)
+    const PRICE = { hoodie: 89, tshirt: 35 };               // in Euro, Endpreis (Kleinunternehmer)
     const SIZES = ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL']; // vor dem Verkauf mit Printful abgleichen
     const FILE = { black: 'schwarz', stone: 'stone', khaki: 'khaki', dust: 'dust' };
     const KEY = 'cart';
