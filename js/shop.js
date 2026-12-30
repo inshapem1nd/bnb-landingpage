@@ -1,9 +1,9 @@
 /* Shop-Entwurf für Drop 01: Größenwahl, Warenkorb-Symbol und Warenkorb.
-   Noch ohne Bezahlung. Preise sind Platzhalter, bis sie festgelegt sind. */
+   Noch ohne Bezahlung. */
 (function () {
     'use strict';
 
-    const PRICE = { hoodie: null, tshirt: null };           // z. B. 49.9; null = Platzhalter
+    const PRICE = { hoodie: 90, tshirt: 39 };               // in Euro, Endpreis (Kleinunternehmer)
     const SIZES = ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL']; // vor dem Verkauf mit Printful abgleichen
     const FILE = { black: 'schwarz', stone: 'stone', khaki: 'khaki', dust: 'dust' };
     const KEY = 'cart';

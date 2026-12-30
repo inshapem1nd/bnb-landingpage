@@ -48,7 +48,7 @@ window.I18N = {
         size: ['Size', 'Größe', 'Taille', 'Talla'],
         choose_size: ['Choose size', 'Größe wählen', 'Choisir la taille', 'Elegir talla'],
         add_cart: ['Add to cart', 'In den Warenkorb', 'Ajouter au panier', 'Añadir a la cesta'],
-        price_note: ['incl. VAT, plus shipping', 'inkl. MwSt., zzgl. Versand', 'TVA incluse, frais de port en sus', 'IVA incluido, envío aparte'],
+        price_note: ['No VAT charged (§ 19 UStG), plus shipping', 'gemäß § 19 UStG keine Umsatzsteuer, zzgl. Versand', 'TVA non facturée (§ 19 UStG), frais de port en sus', 'Sin IVA (§ 19 UStG), envío aparte'],
         cart: ['Cart', 'Warenkorb', 'Panier', 'Cesta'],
         cart_empty: ['Your cart is empty.', 'Dein Warenkorb ist leer.', 'Ton panier est vide.', 'Tu cesta está vacía.'],
         subtotal: ['Subtotal', 'Zwischensumme', 'Sous-total', 'Subtotal'],
