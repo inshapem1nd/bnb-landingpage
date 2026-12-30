@@ -44,6 +44,19 @@ window.I18N = {
         decide_title: ['You decide what drops next.', 'Du entscheidest, was als Nächstes kommt.', 'C’est toi qui décides du prochain drop.', 'Tú decides cuál será el próximo drop.'],
         decide_sub: ['Join the list and be first.', 'Komm auf die Liste und sei zuerst dabei.', 'Rejoins la liste et sois parmi les premiers.', 'Únete a la lista y sé de los primeros.'],
 
+        // Shop
+        size: ['Size', 'Größe', 'Taille', 'Talla'],
+        choose_size: ['Choose size', 'Größe wählen', 'Choisir la taille', 'Elegir talla'],
+        add_cart: ['Add to cart', 'In den Warenkorb', 'Ajouter au panier', 'Añadir a la cesta'],
+        price_note: ['incl. VAT, plus shipping', 'inkl. MwSt., zzgl. Versand', 'TVA incluse, frais de port en sus', 'IVA incluido, envío aparte'],
+        cart: ['Cart', 'Warenkorb', 'Panier', 'Cesta'],
+        cart_empty: ['Your cart is empty.', 'Dein Warenkorb ist leer.', 'Ton panier est vide.', 'Tu cesta está vacía.'],
+        subtotal: ['Subtotal', 'Zwischensumme', 'Sous-total', 'Subtotal'],
+        checkout: ['Checkout', 'Zur Kasse', 'Passer à la caisse', 'Ir a pagar'],
+        pay_soon: ['Payment opens when the shop launches.', 'Bezahlen geht erst, wenn der Shop startet.', 'Le paiement ouvrira au lancement de la boutique.', 'El pago se abrirá cuando arranque la tienda.'],
+        qty_more: ['One more', 'Eins mehr', 'Un de plus', 'Uno más'],
+        qty_less: ['One less', 'Eins weniger', 'Un de moins', 'Uno menos'],
+
         // Hoodie-Farben
         preview_sub: ['Coming soon · Colour preview', 'Kommt bald · Farbvorschau', 'Bientôt · Aperçu couleurs', 'Muy pronto · Colores'],
         colours: ['Colours', 'Farben', 'Couleurs', 'Colores'],
