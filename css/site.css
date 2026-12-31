@@ -425,3 +425,12 @@ button { cursor: pointer; }
 .dots button.c-ecru { background: #efe6d2 content-box; }
 .dots button.c-cypress { background: #455237 content-box; }
 .one-size { font-size: 13px; color: var(--text-2); padding: 0 4px; }
+
+/* Weitere Teile unter den Farbseiten */
+.more { padding-top: 24px; }
+.more h2 { font-size: 22px; font-weight: 600; margin: 0 6px 12px; }
+.more-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 560px; }
+.more-card { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 10px 14px; border-radius: 24px; font-size: 15px; font-weight: 600; text-decoration: none; }
+.more-card img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border-radius: 16px; background: radial-gradient(circle closest-side, rgba(255,255,255,.22), rgba(255,255,255,0)), #050506; padding: 8px; }
+.shop-row .one-size { align-self: center; text-align: center; color: #fff; }
+@media (min-width: 800px) { .more-grid { margin: 0 auto; } .more h2 { text-align: center; } }

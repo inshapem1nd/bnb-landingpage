@@ -27,7 +27,7 @@
             card.style.setProperty('--tint', COLOURS[colour].bg);
             sides.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.side === side)));
             tints.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.tint === colour)));
-            if (link) link.href = '/' + kind + '.html#' + colour; // Beanie hat keine Farbseite
+            if (link) link.href = '/' + kind + '.html#' + colour;
         }
         const flip = () => { if (!sides.length) return; side = side === 'front' ? 'back' : 'front'; render(); };
 

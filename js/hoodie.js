@@ -8,7 +8,9 @@
         black: { file: 'schwarz', bg: '#050506' },
         stone: { file: 'stone', bg: '#3B372D' },
         khaki: { file: 'khaki', bg: '#2E2D20' },
-        dust: { file: 'dust', bg: '#43392C' }
+        dust: { file: 'dust', bg: '#43392C' },
+        ecru: { file: 'ecru', bg: '#45402F' },
+        cypress: { file: 'cypress', bg: '#252D1D' }
     };
     // Welche Farben es gibt, steht als Farbknöpfe in der Seite
     const COLOURS = Array.from(document.querySelectorAll('[data-colour]')).map(b => {
@@ -25,10 +27,10 @@
     const sides = Array.from(document.querySelectorAll('[data-side]'));
     const src = i => side === 'back' ? COLOURS[i].back : COLOURS[i].img;
 
-    COLOURS.forEach(c => { new Image().src = c.img; new Image().src = c.back; });
+    COLOURS.forEach(c => { new Image().src = c.img; if (sides.length) new Image().src = c.back; }); // Beanie ohne Rückseite
 
     function turn(next) {
-        if (next === side) return;
+        if (next === side || !sides.length) return;
         side = next;
         main.src = src(current);
         prev.src = src((current + 1) % COLOURS.length);
