@@ -45,6 +45,10 @@ window.I18N = {
         decide_sub: ['Join the list and be first.', 'Komm auf die Liste und sei zuerst dabei.', 'Rejoins la liste et sois parmi les premiers.', 'Únete a la lista y sé de los primeros.'],
 
         // Shop
+        beanie: ['Beanie', 'Beanie', 'Bonnet', 'Gorro'],
+        one_size: ['One Size', 'One Size', 'Taille unique', 'Talla única'],
+        ecru: ['Ecru', 'Ecru', 'Écru', 'Crudo'],
+        cypress: ['Cypress', 'Cypress', 'Cyprès', 'Ciprés'],
         size: ['Size', 'Größe', 'Taille', 'Talla'],
         choose_size: ['Choose size', 'Größe wählen', 'Choisir la taille', 'Elegir talla'],
         add_cart: ['Add to cart', 'In den Warenkorb', 'Ajouter au panier', 'Añadir a la cesta'],

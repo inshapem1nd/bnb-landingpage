@@ -3,16 +3,19 @@
 (function () {
     'use strict';
 
-    const PRICE = { hoodie: 89, tshirt: 35 };               // in Euro, Endpreis (Kleinunternehmer)
+    const PRICE = { hoodie: 89, tshirt: 35, beanie: 29 };               // in Euro, Endpreis (Kleinunternehmer)
     const SIZES = ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL']; // vor dem Verkauf mit Printful abgleichen
-    const FILE = { black: 'schwarz', stone: 'stone', khaki: 'khaki', dust: 'dust' };
+    const FILE = { black: 'schwarz', stone: 'stone', khaki: 'khaki', dust: 'dust', ecru: 'ecru', cypress: 'cypress' };
+    const ONE = 'OS';                                        // Einheitsgröße (Beanie)
+    const sizesOf = kind => kind === 'beanie' ? [ONE] : SIZES;
+    const sizeName = size => size === ONE ? t('one_size') : size;
     const KEY = 'cart';
     const t = key => window.SITE.t(key);
     const $ = (sel, root) => (root || document).querySelector(sel);
     const el = html => { const x = document.createElement('template'); x.innerHTML = html.trim(); return x.content.firstChild; };
     const money = v => v === null ? '00,00 €' : v.toFixed(2).replace('.', ',') + ' €';
 
-    const valid = i => i && i.kind in PRICE && i.colour in FILE && SIZES.includes(i.size) && i.qty > 0 && i.qty < 100;
+    const valid = i => i && i.kind in PRICE && i.colour in FILE && sizesOf(i.kind).includes(i.size) && i.qty > 0 && i.qty < 100;
     let cart = [];
     function load() {
         try { const c = JSON.parse(localStorage.getItem(KEY) || '[]'); cart = Array.isArray(c) ? c.filter(valid) : []; }
@@ -112,7 +115,7 @@
             const li = el('<li><img alt="" width="76" height="86"><div><b></b><span></span><div class="cart-qty"><button type="button" data-by="-1">−</button><em></em><button type="button" data-by="1">+</button></div></div><strong></strong></li>');
             $('img', li).src = '/img/' + item.kind + '-' + FILE[item.colour] + '.webp';
             $('b', li).textContent = t(item.kind);
-            $('span', li).textContent = t(item.colour) + ' · ' + item.size;
+            $('span', li).textContent = t(item.colour) + ' · ' + sizeName(item.size);
             $('em', li).textContent = item.qty;
             $('strong', li).textContent = money(PRICE[item.kind] === null ? null : PRICE[item.kind] * item.qty);
             li.querySelectorAll('[data-by]').forEach(b => {
@@ -137,7 +140,10 @@
     /* ---------- Kaufen auf der Produktkarte und der Farbseite ---------- */
     const buyers = [];
     function buyer(kind, colour, wrap, withPrice) {
-        const size = picker(withPrice ? 'size' : 'choose_size');
+        const one = sizesOf(kind)[0] === ONE;
+        const size = one
+            ? { value: ONE, box: el('<p class="one-size"></p>'), render() { this.box.textContent = t('one_size'); } }
+            : picker(withPrice ? 'size' : 'choose_size');
         const add = el('<button type="button" class="btn shop-add"></button>');
         add.addEventListener('click', () => {
             if (!size.value) { setTimeout(() => { size.open(true); size.focus(); }); return; }

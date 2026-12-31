@@ -420,3 +420,8 @@ button { cursor: pointer; }
 .cart .cart-pay { background: #fff; }
 .cart-note { font-size: 13px; color: var(--text-2); margin-top: 10px; text-align: center; }
 .shop-row .shop-add { flex-direction: column; justify-content: center; } .shop-row .shop-add small { font-size: 12px; font-weight: 500; white-space: nowrap; }
+.c-ecru { background: #efe6d2; }
+.c-cypress { background: #455237; }
+.dots button.c-ecru { background: #efe6d2 content-box; }
+.dots button.c-cypress { background: #455237 content-box; }
+.one-size { font-size: 13px; color: var(--text-2); padding: 0 4px; }
