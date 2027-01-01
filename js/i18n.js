@@ -73,6 +73,7 @@ window.I18N = {
         // Hoodie-Farben
         preview_sub: ['Coming soon · Colour preview', 'Kommt bald · Farbvorschau', 'Bientôt · Aperçu couleurs', 'Muy pronto · Colores'],
         colours: ['Colours', 'Farben', 'Couleurs', 'Colores'],
+        view_flat: ['Flat', 'Flat', 'À plat', 'Plano'],
         front: ['Front', 'Vorne', 'Face', 'Delante'],
         back_side: ['Back', 'Hinten', 'Dos', 'Detrás'],
         stone: ['Stone', 'Stone', 'Stone', 'Stone'],

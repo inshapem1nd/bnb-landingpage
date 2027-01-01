@@ -15,7 +15,7 @@
     // Welche Farben es gibt, steht als Farbknöpfe in der Seite
     const COLOURS = Array.from(document.querySelectorAll('[data-colour]')).map(b => {
         const c = ALL[b.dataset.colour], base = '/img/' + kind + '-' + c.file;
-        return { key: b.dataset.colour, bg: c.bg, img: base + '.webp', back: base + '-back.webp' };
+        return { key: b.dataset.colour, bg: c.bg, img: base + '.webp', back: base + (kind === 'beanie' ? '-3d.webp' : '-back.webp') };
     });
     const main = document.getElementById('hoodie-main');
     const prev = document.getElementById('hoodie-prev');
@@ -27,7 +27,7 @@
     const sides = Array.from(document.querySelectorAll('[data-side]'));
     const src = i => side === 'back' ? COLOURS[i].back : COLOURS[i].img;
 
-    COLOURS.forEach(c => { new Image().src = c.img; if (sides.length) new Image().src = c.back; }); // Beanie ohne Rückseite
+    COLOURS.forEach(c => { new Image().src = c.img; if (sides.length) new Image().src = c.back; }); // Beanie: zweite Ansicht ist 3D statt Rückseite
 
     function turn(next) {
         if (next === side || !sides.length) return;

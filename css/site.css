@@ -446,5 +446,10 @@ button { cursor: pointer; }
 @media (max-width: 374px) {
     .stage[data-product="tshirt"] .swatches { gap: 5px; }
     .stage[data-product="tshirt"] .swatches > button { width: 34px; height: 34px; }
-    .stage[data-product="tshirt"] .swatches .sides button { padding: 8px 10px; }
+    .stage[data-product="tshirt"] .swatches .sides button, .stage[data-product="beanie"] .swatches .sides button { padding: 8px 10px; }
+}
+
+/* Sehr schmale Handys: Umschalter Flat/3D rutscht in eine eigene Zeile */
+@media (max-width: 374px) {
+    .stage[data-product="beanie"] .swatches { flex-wrap: wrap; row-gap: 8px; }
 }
