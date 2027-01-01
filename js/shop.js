@@ -1,5 +1,5 @@
 /* Shop-Entwurf für Drop 01: Größenwahl, Warenkorb-Symbol und Warenkorb.
-   Noch ohne Bezahlung. */
+   Bezahlen über Stripe (Testmodus), siehe api/checkout.js. */
 (function () {
     'use strict';
 
@@ -112,7 +112,19 @@
     back.addEventListener('click', () => openCart(false));
     $('.cart-close', sheet).addEventListener('click', () => openCart(false));
     document.addEventListener('keydown', e => { if (e.key === 'Escape') openCart(false); });
-    $('.cart-pay', sheet).addEventListener('click', () => { $('.cart-note', sheet).hidden = false; });
+    const pay = $('.cart-pay', sheet), note = $('.cart-note', sheet);
+    pay.addEventListener('click', () => {
+        pay.disabled = true;
+        note.hidden = true;
+        fetch('/api/checkout', {
+            method: 'POST',
+            headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({ lang: document.documentElement.lang, items: cart })
+        }).then(r => r.json()).then(data => {
+            if (!data.ok || !data.url) throw new Error(data.error);
+            location.assign(data.url);
+        }).catch(() => { pay.disabled = false; note.hidden = false; });
+    });
 
     function change(index, by) {
         const item = cart[index];
@@ -154,10 +166,9 @@
         sum.hidden = !count;
         sum.children[0].textContent = t('subtotal');
         sum.children[1].textContent = money(cart.reduce((s, i) => s + PRICE[i.kind] * i.qty, 0));
-        const pay = $('.cart-pay', sheet);
         pay.hidden = !count;
         pay.textContent = t('checkout');
-        $('.cart-note', sheet).textContent = t('pay_soon');
+        $('.cart-note', sheet).textContent = t('pay_error');
     }
 
     /* ---------- Kaufen auf der Produktkarte und der Farbseite ---------- */
@@ -213,7 +224,7 @@
 
     const all = () => { buyers.forEach(f => f()); render(); };
     document.addEventListener('langchange', all);
-    addEventListener('pageshow', e => { if (e.persisted) { load(); render(); } });
+    addEventListener('pageshow', e => { if (e.persisted) { pay.disabled = false; load(); render(); } });
     load();
     all();
 })();

@@ -66,7 +66,12 @@ window.I18N = {
         cart_empty: ['Your cart is empty.', 'Dein Warenkorb ist leer.', 'Ton panier est vide.', 'Tu cesta está vacía.'],
         subtotal: ['Subtotal', 'Zwischensumme', 'Sous-total', 'Subtotal'],
         checkout: ['Checkout', 'Zur Kasse', 'Passer à la caisse', 'Ir a pagar'],
-        pay_soon: ['Payment opens when the shop launches.', 'Bezahlen geht erst, wenn der Shop startet.', 'Le paiement ouvrira au lancement de la boutique.', 'El pago se abrirá cuando arranque la tienda.'],
+        pay_error: ['Checkout is not available right now.', 'Die Kasse ist gerade nicht erreichbar.', 'Le paiement n’est pas disponible pour le moment.', 'El pago no está disponible ahora mismo.'],
+        order_wait: ['Checking your payment …', 'Zahlung wird geprüft …', 'Vérification du paiement …', 'Comprobando el pago …'],
+        order_ok: ['Thank you.', 'Danke.', 'Merci.', 'Gracias.'],
+        order_ok_sub: ['Your test order went through. No real money was charged.', 'Deine Testbestellung ist durch. Es wurde kein echtes Geld abgebucht.', 'Ta commande test est passée. Aucun argent réel n’a été débité.', 'Tu pedido de prueba se ha realizado. No se ha cobrado dinero real.'],
+        order_open: ['Payment not confirmed.', 'Zahlung nicht bestätigt.', 'Paiement non confirmé.', 'Pago no confirmado.'],
+        order_open_sub: ['Nothing was ordered. Your cart is still there.', 'Es wurde nichts bestellt. Dein Warenkorb ist noch da.', 'Rien n’a été commandé. Ton panier est toujours là.', 'No se ha pedido nada. Tu cesta sigue ahí.'],
         qty_more: ['One more', 'Eins mehr', 'Un de plus', 'Uno más'],
         qty_less: ['One less', 'Eins weniger', 'Un de moins', 'Uno menos'],
 
