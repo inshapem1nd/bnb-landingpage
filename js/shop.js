@@ -13,7 +13,8 @@
     const t = key => window.SITE.t(key);
     const $ = (sel, root) => (root || document).querySelector(sel);
     const el = html => { const x = document.createElement('template'); x.innerHTML = html.trim(); return x.content.firstChild; };
-    const money = v => v === null ? '00,00 €' : v.toFixed(2).replace('.', ',') + ' €';
+    const english = () => document.documentElement.lang === 'en';
+    const money = v => english() ? '€' + v.toFixed(2) : v.toFixed(2).replace('.', ',') + ' €';
 
     const valid = i => i && i.kind in PRICE && i.colour in FILE && sizesOf(i.kind).includes(i.size) && i.qty > 0 && i.qty < 100;
     let cart = [];
@@ -33,13 +34,16 @@
         const box = el('<details class="chart"><summary></summary><table><thead><tr><th></th><th></th><th></th><th></th></tr></thead><tbody></tbody></table><p></p></details>');
         CHART[kind].forEach((row, n) => {
             const tr = $('tbody', box).insertRow();
-            [SIZES[n], ...row].forEach(v => { tr.insertCell().textContent = String(v).replace('.', ','); });
+            [SIZES[n], ...row].forEach(v => { tr.insertCell().textContent = v; });
         });
         parent.appendChild(box);
         return () => {
             $('summary', box).textContent = t('size_chart');
             ['size', 'chest', 'length', 'sleeve'].forEach((k, n) => { box.querySelectorAll('th')[n].textContent = t(k); });
             $('p', box).textContent = t('chart_note');
+            CHART[kind].forEach((row, n) => row.forEach((v, c) => {
+                $('tbody', box).rows[n].cells[c + 1].textContent = english() ? String(v) : String(v).replace('.', ',');
+            }));
         };
     }
 
@@ -137,7 +141,7 @@
             $('b', li).textContent = t(item.kind);
             $('span', li).textContent = t(item.colour) + ' · ' + sizeName(item.size);
             $('em', li).textContent = item.qty;
-            $('strong', li).textContent = money(PRICE[item.kind] === null ? null : PRICE[item.kind] * item.qty);
+            $('strong', li).textContent = money(PRICE[item.kind] * item.qty);
             li.querySelectorAll('[data-by]').forEach(b => {
                 const by = Number(b.dataset.by);
                 b.dataset.index = n;
@@ -146,11 +150,10 @@
             });
             list.appendChild(li);
         });
-        const known = cart.every(i => PRICE[i.kind] !== null);
         const sum = $('.cart-sum', sheet);
         sum.hidden = !count;
         sum.children[0].textContent = t('subtotal');
-        sum.children[1].textContent = money(known ? cart.reduce((s, i) => s + PRICE[i.kind] * i.qty, 0) : null);
+        sum.children[1].textContent = money(cart.reduce((s, i) => s + PRICE[i.kind] * i.qty, 0));
         const pay = $('.cart-pay', sheet);
         pay.hidden = !count;
         pay.textContent = t('checkout');

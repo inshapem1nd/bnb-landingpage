@@ -70,8 +70,8 @@ window.I18N = {
         // Hoodie-Farben
         preview_sub: ['Coming soon · Colour preview', 'Kommt bald · Farbvorschau', 'Bientôt · Aperçu couleurs', 'Muy pronto · Colores'],
         colours: ['Colours', 'Farben', 'Couleurs', 'Colores'],
-        front: ['Front', 'Vorne', 'Face', 'Frente'],
-        back_side: ['Back', 'Hinten', 'Dos', 'Espalda'],
+        front: ['Front', 'Vorne', 'Face', 'Delante'],
+        back_side: ['Back', 'Hinten', 'Dos', 'Detrás'],
         stone: ['Stone', 'Stone', 'Stone', 'Stone'],
         khaki: ['Khaki', 'Khaki', 'Kaki', 'Caqui'],
         dust: ['Desert Dust', 'Desert Dust', 'Desert Dust', 'Desert Dust'],
@@ -79,9 +79,9 @@ window.I18N = {
 
         // Blueprint
         bp_title: ['The<br>Blueprint', 'Der<br>Blueprint', 'Le<br>Blueprint', 'El<br>Blueprint'],
-        bp_shot_today: ['Screenshot of the Blueprint: Today, with protein, training and weight', 'Screenshot des Blueprints: Heute, mit Protein, Training und Gewicht', 'Capture d’écran du Blueprint: Aujourd’hui, avec protéines, entraînement et poids', 'Captura de pantalla del Blueprint: Hoy, con proteínas, entrenamiento y peso'],
-        bp_shot_wiki: ['Screenshot of the Blueprint: Wiki, with training and nutrition', 'Screenshot des Blueprints: Wiki, mit Training und Ernährung', 'Capture d’écran du Blueprint: Wiki, avec entraînement et nutrition', 'Captura de pantalla del Blueprint: Wiki, con entrenamiento y nutrición'],
-        bp_shot_insights: ['Screenshot of the Blueprint: Insights, with your recent days at a glance', 'Screenshot des Blueprints: Insights, mit den letzten Tagen im Überblick', 'Capture d’écran du Blueprint: Insights, avec les derniers jours en un coup d’œil', 'Captura de pantalla del Blueprint: Insights, con los últimos días de un vistazo'],
+        bp_shot_today: ['Screenshot of the Blueprint: Today, with protein, training and weight', 'Screenshot des Blueprints: Heute, mit Protein, Training und Gewicht', 'Capture d’écran du Blueprint : Aujourd’hui, avec protéines, entraînement et poids', 'Captura de pantalla del Blueprint: Hoy, con proteínas, entrenamiento y peso'],
+        bp_shot_wiki: ['Screenshot of the Blueprint: Wiki, with training and nutrition', 'Screenshot des Blueprints: Wiki, mit Training und Ernährung', 'Capture d’écran du Blueprint : Wiki, avec entraînement et nutrition', 'Captura de pantalla del Blueprint: Wiki, con entrenamiento y nutrición'],
+        bp_shot_insights: ['Screenshot of the Blueprint: Insights, with your recent days at a glance', 'Screenshot des Blueprints: Insights, mit den letzten Tagen im Überblick', 'Capture d’écran du Blueprint : Insights, avec les derniers jours en un coup d’œil', 'Captura de pantalla del Blueprint: Insights, con los últimos días de un vistazo'],
         bp_cut: ['Cut', 'Cut', 'Sèche', 'Definición'],
         bp_build: ['Build', 'Aufbau', 'Prise de masse', 'Volumen'],
         bp_nutrition: ['Nutrition', 'Ernährung', 'Nutrition', 'Nutrición'],
@@ -104,7 +104,7 @@ window.I18N = {
         rec_disclaimer: ['Advertising: This page contains affiliate links (*). As an Amazon Associate I earn from qualifying purchases.', 'Werbung: Diese Seite enthält Affiliate-Links (*). Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.', 'Publicité : cette page contient des liens d\'affiliation (*). En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.', 'Publicidad: esta página contiene enlaces de afiliados (*). Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.'],
 
         // Newsletter
-        nl_title: ['Be first.', 'Sei zuerst dabei.', 'Sois en premier.', 'Sé de los primeros.'],
+        nl_title: ['Be first.', 'Sei zuerst dabei.', 'Sois parmi les premiers.', 'Sé de los primeros.'],
         nl_sub: ['Get the news when Drop 01 lands.', 'Erfahre es, sobald Drop 01 da ist.', 'Reçois l’info dès que le Drop 01 arrive.', 'Entérate cuando llegue el Drop 01.'],
         nl_email: ['Email', 'E-Mail', 'E-mail', 'Email'],
         nl_placeholder: ['you@example.com', 'du@beispiel.de', 'toi@exemple.fr', 'tu@ejemplo.es'],
