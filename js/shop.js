@@ -23,6 +23,26 @@
     }
     function save() { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) { /* privater Modus */ } }
 
+    /* ---------- Größentabelle ---------- */
+    // Herstellermaße in cm, flach gemessen: halbe Brustweite, Länge, Ärmel (mit Muster prüfen)
+    const CHART = {
+        hoodie: [[59.1, 59.7, 50.8], [61, 64.1, 55.2], [64.8, 67.3, 57.2], [69.2, 69.9, 59.1], [74.3, 73, 59.7], [78.7, 75.6, 59.7], [83.8, 78.1, 59.7]],
+        tshirt: [[47.5, 65, 21], [49.5, 69, 22.5], [53.5, 73, 24], [56.5, 75, 24.5], [59.5, 77, 25], [63.5, 79, 25.5], [67.5, 81, 26]]
+    };
+    function sizeChart(kind, parent) {
+        const box = el('<details class="chart"><summary></summary><table><thead><tr><th></th><th></th><th></th><th></th></tr></thead><tbody></tbody></table><p></p></details>');
+        CHART[kind].forEach((row, n) => {
+            const tr = $('tbody', box).insertRow();
+            [SIZES[n], ...row].forEach(v => { tr.insertCell().textContent = String(v).replace('.', ','); });
+        });
+        parent.appendChild(box);
+        return () => {
+            $('summary', box).textContent = t('size_chart');
+            ['size', 'chest', 'length', 'sleeve'].forEach((k, n) => { box.querySelectorAll('th')[n].textContent = t(k); });
+            $('p', box).textContent = t('chart_note');
+        };
+    }
+
     /* ---------- Aufklappbare Größenwahl ---------- */
     const pickers = [];
     function picker(empty) {
@@ -167,6 +187,7 @@
         const wrap = el('<div class="shop"><div class="shop-price"><strong></strong><span></span></div></div>');
         product.appendChild(wrap);
         buyer(kind, () => $('[data-tint][aria-pressed="true"]', product).dataset.tint, wrap, false);
+        if (CHART[kind]) buyers.push(sizeChart(kind, wrap));
         buyers.push(() => { $('strong', wrap).textContent = money(PRICE[kind]); $('.shop-price span', wrap).textContent = t('price_note'); });
     });
 
@@ -179,6 +200,12 @@
         if (join) join.hidden = true;
         panel.appendChild(wrap);
         buyer(stage.dataset.product || 'hoodie', () => $('[data-colour][aria-pressed="true"]', stage).dataset.colour, wrap, true);
+        const kind = stage.dataset.product || 'hoodie';
+        if (CHART[kind]) {
+            const holder = el('<div class="wrap chart-wrap"></div>');
+            $('.more').before(holder);
+            buyers.push(sizeChart(kind, holder));
+        }
     }
 
     const all = () => { buyers.forEach(f => f()); render(); };

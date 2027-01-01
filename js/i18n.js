@@ -45,6 +45,11 @@ window.I18N = {
         decide_sub: ['Join the list and be first.', 'Komm auf die Liste und sei zuerst dabei.', 'Rejoins la liste et sois parmi les premiers.', 'Únete a la lista y sé de los primeros.'],
 
         // Shop
+        size_chart: ['Size chart', 'Größentabelle', 'Guide des tailles', 'Guía de tallas'],
+        chest: ['Chest ½', 'Brust ½', 'Poitrine ½', 'Pecho ½'],
+        length: ['Length', 'Länge', 'Longueur', 'Largo'],
+        sleeve: ['Sleeve', 'Ärmel', 'Manche', 'Manga'],
+        chart_note: ['In cm, garment laid flat', 'In cm, Kleidungsstück flach gemessen', 'En cm, vêtement à plat', 'En cm, prenda en plano'],
         more_drop: ['Also in Drop 01', 'Auch in Drop 01', 'Aussi dans le Drop 01', 'También en Drop 01'],
         beanie: ['Beanie', 'Beanie', 'Bonnet', 'Gorro'],
         one_size: ['One Size', 'One Size', 'Taille unique', 'Talla única'],
